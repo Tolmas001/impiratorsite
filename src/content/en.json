@@ -1,0 +1,988 @@
+{
+ "t": {
+  "k0": "Marketing · Sales · IT · Systems · HR",
+  "k1": "Built for the Uzbekistan market",
+  "k2": "Building a business empire together.",
+  "k3": "<b>About us</b> · Imperator Biznes",
+  "k4": "Growing a business takes more than ads or sales — it takes <em>a complete system, strategy and team</em>.",
+  "k5": "Imperator Biznes helps entrepreneurs in Uzbekistan grow, systematise and automate their businesses. We analyse each client’s business from the ground up, find the root of the problem and put in place a system that is accountable for results. We don’t stop at advice — we implement the changes with you.",
+  "k6": "Turning 10,000+ entrepreneurs in Uzbekistan into owners of truly systematised businesses — our goal and our mission to take the national business culture to the next level.",
+  "k7": "How we work",
+  "k8": "Analysis",
+  "k9": "Diagnosing the market, audience, competitors and internal processes.",
+  "k10": "Strategy",
+  "k11": "The root cause and a roadmap measured by KPIs.",
+  "k12": "Implementation",
+  "k13": "We implement advertising, sales, CRM, team and systems ourselves.",
+  "k14": "Results",
+  "k15": "Monthly reporting, analysis and optimisation — until results are stable.",
+  "k16": "Our values",
+  "k17": "I",
+  "k18": "Results first",
+  "k19": "Every project is numbers, growth and facts.",
+  "k20": "II",
+  "k21": "Systems thinking",
+  "k22": "Marketing → sales → HR → IT → finance.",
+  "k23": "III",
+  "k24": "Honesty and transparency",
+  "k25": "Real results and measurable KPIs.",
+  "k26": "IV",
+  "k27": "Long-term partnership",
+  "k28": "We look for partners, not just clients.",
+  "k29": "V",
+  "k30": "Innovation",
+  "k31": "We use technology to make business simpler and faster.",
+  "k32": "From marketing to HR in one system",
+  "k33": "Experienced hands-on specialists",
+  "k34": "Personal approach and ongoing partnership",
+  "k35": "A results KPI in every project",
+  "k36": "Solutions tailored to Uzbekistan",
+  "k37": "<b>Services</b> · 5 areas, 19 services",
+  "k38": "A practical solution for every part of your business",
+  "k39": "Marketing, sales, IT, systems and HR — every service follows “problem → solution → process → result”. Flick cards aside to browse, tap one to read more.",
+  "k40": "Read more",
+  "k41": "Get a consultation",
+  "k42": "Drag or use ← → keys",
+  "k43": "<b>Results</b> · our clients’ projects",
+  "k44": "Small budgets, big results",
+  "k45": "What companies achieved within 1–3 months of working with us. Open a row to see what was done.",
+  "k46": "sales growth",
+  "k47": "marketing cost optimisation",
+  "k48": "team efficiency",
+  "k49": "of owners’ operational load lifted",
+  "k50": "All projects in numbers",
+  "k51": "Client",
+  "k52": "Leads",
+  "k53": "Conversion",
+  "k54": "Budget",
+  "k55": "Average order",
+  "k56": "Revenue",
+  "k57": "Result",
+  "k58": "ROI — revenue for every unit spent on advertising. Oil Bank: in 1 month daily customers grew from 4–6 to 15–18, ad conversion from 12% to 43%, monthly sales from ~50 to 200 million soum.",
+  "k59": "<b>Blog</b> · practical articles",
+  "k60": "On marketing, sales and management",
+  "k62": "<b>Careers</b> · join the team",
+  "k63": "We’re looking for people who work for results",
+  "k64": "Sample vacancies — will be replaced with current openings.",
+  "k65": "<b>Contact</b> · free strategy",
+  "k66": "Your business is our next success story",
+  "k67": "We’ll analyse your business and offer a 3-stage growth strategy for free.",
+  "k68": "Menu",
+  "k69": "<a href=\"#xizmatlar\">Services</a><a href=\"#haqimizda\">About</a><a href=\"#natijalar\">Results</a><a href=\"#blog\">Blog</a><a href=\"#vakansiya\">Careers</a><a href=\"#aloqa\">Contact</a>",
+  "k70": "Consultation",
+  "k71": "Building a business empire together.",
+  "k72": "A business that grows without its owner and is run by numbers — marketing, sales, IT, HR and systems in one team.",
+  "k73": "<a class=\"btn\" href=\"#aloqa\">Get a consultation</a><a class=\"btn o\" href=\"#xizmatlar\">Services</a>",
+  "k74": "Services",
+  "k75": "About",
+  "k76": "Results",
+  "k77": "Blog",
+  "k78": "Careers",
+  "k79": "Contact",
+  "tr.l1": "<b>Our clients</b> · they trusted us",
+  "tr.l2": "<b>Reviews</b> · in our clients’ words",
+  "tl.l": "<b>Free tools</b> · in 2 minutes",
+  "tl.h": "How systematised is your business?",
+  "tl.t1": "Business audit test",
+  "tl.t2": "Results calculator",
+  "cl.b": "Monthly ad budget",
+  "cl.c": "Average order value",
+  "f.name": "Your name",
+  "f.ph": "Phone number",
+  "f.svc": "Service you’re interested in",
+  "f.when": "Consultation time (optional)",
+  "f.bkn": "The chosen time is added to your request — a manager will call to confirm.",
+  "f.msg": "Briefly about your business",
+  "f.msgp": "Industry, team size, main challenge…",
+  "f.cons": "I agree to the processing of my personal data. <a href=\"#maxfiylik\">Privacy policy</a>",
+  "f.send": "Send request",
+  "f.ok": "Thank you! Your request has been received — we’ll be in touch soon.",
+  "ft.priv": "Privacy policy"
+ },
+ "G": [
+  {
+   "id": "marketing",
+   "name": "Marketing",
+   "items": [
+    {
+     "t": "Full-service marketing",
+     "s": "A step-by-step marketing system, from strategy to ad performance analysis.",
+     "p": "Many companies advertise but see no results — because they have no single marketing strategy.",
+     "y": "We build a step-by-step marketing system for your business, from strategy to analysing ad results.",
+     "j": [
+      "Market, audience and competitor analysis",
+      "Brand positioning and USP",
+      "Marketing strategy (online + offline)",
+      "Channel selection: Meta Ads, Google, Telegram, TikTok, outdoor",
+      "Content, SMM, design and branding managed as one",
+      "Monthly results analysis and optimisation"
+     ],
+     "r": [
+      "2–3× more customer flow",
+      "Optimised ad spend",
+      "Stronger brand reputation",
+      "ROI up to +40–60%",
+      "Marketing becomes a system"
+     ],
+     "a": [
+      "Every ad works for results",
+      "You get a “market capture strategy”",
+      "A systematic approach, professional results"
+     ]
+    },
+    {
+     "t": "SMM",
+     "s": "Not pretty posts — communication that sells.",
+     "p": "Many companies run SMM: followers grow, sales don’t.",
+     "y": "We run SMM as a communication tool that serves sales.",
+     "j": [
+      "In-depth audience research",
+      "Content strategy",
+      "Brand tone of voice",
+      "Reels, posts, stories, promo videos",
+      "Targeted ads and results analysis",
+      "A trustworthy social media image"
+     ],
+     "r": [
+      "An engaged audience forms around the brand",
+      "More enquiries and sales",
+      "Your page becomes a “working channel”"
+     ],
+     "a": [
+      "Content aligned with marketing strategy",
+      "Monthly analysis and progress report",
+      "Consistent design and voice"
+     ]
+    },
+    {
+     "t": "Branding & naming",
+     "s": "We build brands from meaning, values and emotion — not just design.",
+     "p": "Many businesses get a nice logo but never become a recognised brand.",
+     "y": "We create a brand not only from design, but from meaning, values and emotion.",
+     "j": [
+      "Brand mission, values and idea",
+      "Name, logo, colours, typeface, slogan",
+      "Corporate identity and brand book",
+      "Visual and verbal communication system"
+     ],
+     "r": [
+      "An easily recognised brand",
+      "A memorable name",
+      "A distinct market position and emotional image"
+     ],
+     "a": [
+      "Professional brand book (PDF)",
+      "3–5 naming options",
+      "A brand concept that stands out"
+     ]
+    },
+    {
+     "t": "Personal brand",
+     "s": "For leaders, experts, coaches, bloggers and entrepreneurs.",
+     "p": "Leaders, experts, coaches, bloggers and entrepreneurs.",
+     "pl": "Who it’s for",
+     "y": "Turn a person into a brand, build trust and convert the audience into loyal clients.",
+     "yl": "Goal",
+     "j": [
+      "Personal positioning and values",
+      "Content strategy and media plan",
+      "Photo shoots, video interviews, reels",
+      "Professional social media presence",
+      "PR and trust-building strategy"
+     ],
+     "r": [
+      "Your name becomes a “brand”",
+      "Your audience sees you as an expert",
+      "More offers, enquiries and interviews"
+     ],
+     "a": [
+      "Instagram, Telegram, YouTube integration",
+      "Content calendar and ready posts",
+      "PR appearance strategy"
+     ]
+    },
+    {
+     "t": "Performance marketing",
+     "s": "Every ad is measured in numbers: CTR, CPL, ROI.",
+     "p": "You advertise, but the outcome is unclear — spend doesn’t translate into results.",
+     "y": "We apply a metrics-driven performance approach: every ad is measured in numbers.",
+     "j": [
+      "Set goals (leads, sales, awareness)",
+      "Choose platforms: Meta, Google, TikTok, Yandex",
+      "Launch test campaigns",
+      "Analyse CTR, CPL, ROI",
+      "Optimise the campaigns that perform"
+     ],
+     "r": [
+      "Every soum delivers",
+      "Customer flow grows",
+      "Advertising is measured and managed"
+     ],
+     "a": [
+      "KPI-based work",
+      "Monthly analytics reports",
+      "100% transparency"
+     ]
+    },
+    {
+     "t": "Production",
+     "s": "Ads, reels, interviews and promos — premium content for your brand.",
+     "p": null,
+     "y": "Present the brand professionally and emotionally.",
+     "yl": "Goal",
+     "j": [
+      "Creative concept and script",
+      "Video and photo: ads, reels, interviews, promos",
+      "Editing, colour grading, subtitles and branding",
+      "Adapting content to each platform"
+     ],
+     "r": [
+      "A trustworthy, modern brand look",
+      "A “premium” impression on social media",
+      "Ad effectiveness up to +70%"
+     ],
+     "a": [
+      "Studio or on-location shooting",
+      "Reels and short-form content",
+      "Ready formats for PR and ads"
+     ]
+    },
+    {
+     "t": "Design",
+     "s": "Banners, web design, brand books, packaging, catalogues and presentations.",
+     "p": null,
+     "y": "Express the brand professionally and memorably through visuals.",
+     "yl": "Goal",
+     "j": [
+      "Ad banners",
+      "Web design and UX prototyping",
+      "Brand book",
+      "Packaging design",
+      "Business cards, catalogues, presentations"
+     ],
+     "jl": "Services",
+     "r": [
+      "Every design serves sales",
+      "A consistent brand style",
+      "Professional, modern visuals"
+     ],
+     "a": [
+      "Every design fits a marketing goal",
+      "Delivered with a full brand book",
+      "Ready for mobile, web and print"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sotuv",
+   "name": "Sales",
+   "items": [
+    {
+     "t": "Sales department consulting & audit",
+     "s": "A full sales system diagnosis and a 30-day roadmap.",
+     "p": "You have a sales team, but results are low, clients slip away, managers lack motivation and leadership can’t see the real picture.",
+     "y": "We diagnose the entire sales system, find the root of every problem and build a clear action plan (roadmap).",
+     "j": [
+      "Audit scripts, KPIs, CRM and manager performance",
+      "Analyse the client base, objections and loss reasons",
+      "Analyse and optimise the sales funnel",
+      "Strategic improvement plan",
+      "Measure results and move to the next stage"
+     ],
+     "r": [
+      "Strengths and weaknesses identified",
+      "A results-driven 30-day roadmap",
+      "Manager efficiency up 40–60%",
+      "Lost clients recovered"
+     ],
+     "a": [
+      "An audit model tailored to you",
+      "A visual analytical report for leadership",
+      "100% practical recommendations"
+     ]
+    },
+    {
+     "t": "Sales department from scratch",
+     "s": "Strategy, people, scripts, CRM — a turnkey system.",
+     "p": "You invest in marketing, but there are no results — because the sales system is missing or broken.",
+     "y": "We build your sales department from scratch — strategy, system, people, scripts and automation.",
+     "j": [
+      "Product and audience analysis",
+      "Department structure and roles",
+      "Scripts, KPIs, motivation and control",
+      "CRM setup and automation",
+      "Manager training",
+      "1–2 months of support and stabilisation"
+     ],
+     "r": [
+      "A self-running sales department",
+      "A team of results-driven managers",
+      "KPIs, CRM and motivation fully working",
+      "2–3× sales volume"
+     ],
+     "a": [
+      "A turnkey system",
+      "Scripts fitted to your business model",
+      "A monitoring dashboard for leadership"
+     ]
+    },
+    {
+     "t": "Turning managers into strong closers",
+     "s": "Hands-on training in psychology, communication and deal closing.",
+     "p": "Salespeople get enquiries but can’t close, can’t handle objections or build trust.",
+     "y": "We train managers in psychology, communication and sales technique — turning them into professional closers.",
+     "j": [
+      "Diagnose each manager",
+      "Training: trust, objections, process control, closing",
+      "Scripts, sales psychology, storytelling",
+      "Weekly training + coaching",
+      "Measure growth by KPIs"
+     ],
+     "r": [
+      "2–3× more closed deals",
+      "A development plan for every manager",
+      "A sales culture inside the company"
+     ],
+     "a": [
+      "100% practical training",
+      "Objection library with ready answers",
+      "Growth reports for leadership"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "it",
+   "name": "IT services",
+   "items": [
+    {
+     "t": "CRM & business automation",
+     "s": "Bitrix24, amoCRM or custom CRM — control from lead to sale.",
+     "p": null,
+     "y": "We unite sales, marketing and service in one CRM.",
+     "yl": "Goal",
+     "j": [
+      "Implement Bitrix24, amoCRM or a custom CRM",
+      "Integrate departments",
+      "Automated pipeline: lead → client → offer → deal",
+      "Real-time KPIs and financials",
+      "SMS/email and reminder automation"
+     ],
+     "r": [
+      "An organised client base",
+      "Every lead under control",
+      "Reports in one click",
+      "Up to 60% fewer lost clients",
+      "Leadership monitors the business online"
+     ],
+     "a": [
+      "Full staff training",
+      "CRM + website + bot + ads integration"
+     ]
+    },
+    {
+     "t": "Website & online store",
+     "s": "Not a digital business card — a site that sells.",
+     "p": null,
+     "y": "A convenient web presence that strengthens the brand and brings sales.",
+     "yl": "Goal",
+     "j": [
+      "UI/UX design",
+      "SEO for Google and Yandex",
+      "Click, Payme, Stripe integration",
+      "Responsive design",
+      "Google Analytics, Meta Pixel"
+     ],
+     "r": [
+      "The site works for sales",
+      "Visitors become clients",
+      "The company looks credible"
+     ],
+     "a": [
+      "Launch and technical support"
+     ]
+    },
+    {
+     "t": "Telegram bots, mobile apps, platforms",
+     "s": "Ordering, service and management systems that run 24/7.",
+     "p": null,
+     "y": "A digital product built around your process: a bot, an app or an internal platform.",
+     "yl": "Goal",
+     "j": [
+      "Telegram bot: orders, sales, staff control",
+      "Mobile app: Android and iOS",
+      "Custom platform: CRM, ERP, LMS, HRM"
+     ],
+     "r": [
+      "A service that runs 24/7",
+      "A convenient client interface",
+      "Automatic orders and notifications"
+     ],
+     "a": [
+      "Design, backend, testing and launch by one team"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tizim",
+   "name": "Systems",
+   "items": [
+    {
+     "t": "Consulting & audit",
+     "s": "Sales, marketing, IT, HR, finance and service — a full diagnosis.",
+     "p": null,
+     "y": "A “system map” of the business: who is responsible for what, when and how.",
+     "yl": "Goal",
+     "j": [
+      "Interview and data collection",
+      "Internal process analysis",
+      "SWOT analysis",
+      "Final report and strategic roadmap"
+     ],
+     "r": [
+      "Clear diagnosis: problems and opportunities",
+      "An operating model for each department",
+      "A step-by-step plan"
+     ],
+     "a": [
+      "Personal consulting sessions for the owner"
+     ]
+    },
+    {
+     "t": "Full business systematisation",
+     "s": "SOPs, regulations, KPIs and monitoring — a company that runs like a machine.",
+     "p": "Disorder and the human factor slow the business down.",
+     "y": "We implement job descriptions, regulations, SOPs, KPIs and CRM/HRM/finance monitoring.",
+     "j": [
+      "System design based on the audit",
+      "Automate structure and processes",
+      "Integrate KPIs",
+      "Training and onboarding",
+      "Monitoring and support"
+     ],
+     "r": [
+      "Every department works to clear standards",
+      "Staff make decisions independently",
+      "The business runs without the owner",
+      "2–3× efficiency"
+     ],
+     "a": [
+      "3 months of guaranteed support"
+     ]
+    },
+    {
+     "t": "Freeing the owner from operations",
+     "s": "The owner works on the business, not in it.",
+     "p": "The owner spends their time on daily operations, with no time left for strategy.",
+     "y": "Through delegation, middle managers, a dashboard and reporting, we turn the owner into a strategic leader.",
+     "j": [
+      "Step the owner out of daily processes gradually",
+      "Prepare department heads and motivation",
+      "Automate monitoring",
+      "Track and stabilise results"
+     ],
+     "r": [
+      "The company grows on strategic decisions",
+      "The system makes a profit without the owner",
+      "The owner regains time and freedom"
+     ],
+     "a": [
+      "Weekly and monthly owner reports"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hr",
+   "name": "HR",
+   "items": [
+    {
+     "t": "Hiring qualified staff",
+     "s": "Headhunting, psychometric tests, 3-stage interviews and a trial day.",
+     "p": null,
+     "y": "The right people for every role — aligned with your values and focused on results.",
+     "yl": "Goal",
+     "j": [
+      "Role profile and competency model",
+      "Job posts and candidate pool (headhunting)",
+      "Psychometric tests; HR, technical and culture interviews",
+      "Trial day and onboarding"
+     ],
+     "r": [
+      "The right person for every department",
+      "Staff turnover down up to 40%",
+      "New hires deliver within 2–3 weeks"
+     ],
+     "a": [
+      "HR diagnostic report"
+     ]
+    },
+    {
+     "t": "Staff training & development",
+     "s": "Dedicated modules for sales, marketing and leadership.",
+     "p": null,
+     "y": "Equip the team with modern knowledge, soft/hard skills and effective ways of working.",
+     "yl": "Goal",
+     "j": [
+      "Assess current level",
+      "Design the training programme",
+      "Training and practical sessions",
+      "Measure results (pre/post test)"
+     ],
+     "r": [
+      "Skills up 50–70%",
+      "Higher motivation and trust",
+      "Everyone delivers in their role"
+     ],
+     "a": [
+      "KPI-based development system"
+     ]
+    },
+    {
+     "t": "HR department from scratch",
+     "s": "Structure, regulations, KPIs and company culture.",
+     "p": null,
+     "y": "Set up and automate the HR function systematically.",
+     "yl": "Goal",
+     "j": [
+      "HR strategy",
+      "Hiring, evaluation and motivation regulations",
+      "Automation via CRM/ERP",
+      "HR team training and monitoring"
+     ],
+     "r": [
+      "A self-running HR department",
+      "Stable motivation",
+      "A company that grows through its people"
+     ],
+     "a": [
+      "HR management consulting for leaders"
+     ]
+    }
+   ]
+  }
+ ],
+ "R": [
+  [
+   "Salesway",
+   "IT & CRM services",
+   130,
+   "40%",
+   "$500",
+   "$800–1,200",
+   "$52,000",
+   "104× ROI",
+   [
+    "Full funnel: ad → call → sale",
+    "Sales scripts and CRM automation",
+    "KPIs and motivation for managers",
+    "Lead-to-client conversion doubled"
+   ]
+  ],
+  [
+   "Kafolat CRM",
+   "Software solutions (B2B)",
+   122,
+   "40%",
+   "$400",
+   "$600–800",
+   "$33,000",
+   "82.5× ROI",
+   [
+    "Targeted campaign for a CRM product",
+    "Optimised ad copy and visuals",
+    "Automated client follow-up",
+    "Results within 15 days"
+   ]
+  ],
+  [
+   "Ebe Mebel",
+   "Furniture manufacturing & design",
+   210,
+   "45%",
+   "$650",
+   "$900–1,100",
+   "$72,000",
+   "110× ROI",
+   [
+    "Content marketing and targeting strategy",
+    "“Made-to-order furniture” video campaign",
+    "CRM segmentation and automated messages",
+    "Average order up 25%"
+   ]
+  ],
+  [
+   "Ebe Remont",
+   "Renovation & interior design",
+   300,
+   "42%",
+   "$900",
+   "$1,200–1,500",
+   "$110,000",
+   "122× ROI",
+   [
+    "Website and Telegram bot for the brand",
+    "Scripts and CRM process for sales",
+    "Steady lead flow from Google and Instagram",
+    "Owner’s operational management automated"
+   ]
+  ],
+  [
+   "Drivers Village",
+   "Driving school network",
+   540,
+   "38%",
+   "$1,500",
+   "$1,500–2,500",
+   "$1–2M brand asset",
+   "Awareness +40%",
+   [
+    "Rebrand: logo, slogan, visual identity",
+    "Mass campaign on Instagram, Telegram and billboards",
+    "Student referral programme",
+    "Became a market leader within 3 months"
+   ]
+  ],
+  [
+   "CTS United",
+   "International logistics",
+   480,
+   "50%",
+   "$1,200",
+   "$1,800–2,200",
+   "$1,000,000",
+   "Awareness +70%",
+   [
+    "Corporate identity reworked",
+    "Ad materials in 3 languages: UZ, RU, EN",
+    "Digital PR: YouTube interviews, articles",
+    "4 new international partnership contracts"
+   ]
+  ],
+  [
+   "Erect Holding",
+   "Construction company",
+   620,
+   "36%",
+   "$1,800",
+   "$2,000–3,000",
+   "$1,800,000",
+   "Sales +33%",
+   [
+    "Marketing and sales rebuilt for 3 residential projects",
+    "CRM, IP telephony, lead analytics",
+    "Telegram bot and Google Maps optimised",
+    "KPIs and motivation for managers"
+   ]
+  ],
+  [
+   "Water Tech",
+   "Industrial water filters",
+   250,
+   "41%",
+   "$800",
+   "$900–1,200",
+   "$200,000",
+   "250× ROI",
+   [
+    "B2B marketing strategy for a technical product",
+    "Lead generation on Telegram and Google",
+    "Automated client follow-up for sales",
+    "Contracts with 3 major companies"
+   ]
+  ],
+  [
+   "Sayid Ali Muhammadjonov",
+   "Personal brand / business coach",
+   180,
+   "47%",
+   "$500",
+   "$700–1,000",
+   "$87,000",
+   "174× ROI",
+   [
+    "Strategic content direction",
+    "SMM and ad funnel",
+    "Sales automation for online courses",
+    "3× more enquiries in 1 month"
+   ]
+  ],
+  [
+   "Oil Bank",
+   "Car service · 1-month project",
+   310,
+   "43%",
+   "$700 (≈9M soum)",
+   "250–300k soum",
+   "200M soum",
+   "~22× ROI",
+   [
+    "Marketing and sales fully rebuilt",
+    "CRM and IP telephony: every client in one system",
+    "Scripts, KPIs and bonus system",
+    "Ad spend down 3×, sales up 4×",
+    "Repeat customers up to 45%"
+   ]
+  ]
+ ],
+ "B": [
+  [
+   "Marketing",
+   "Why ads but no sales?",
+   "Why your ad budget isn’t paying off — and how to fix it.",
+   "<p>Many entrepreneurs spend on advertising, yet sales barely move by the end of the month. Usually the problem isn’t the ad itself — it’s the chain that follows it.</p><h2>1. No single strategy</h2><p>Instagram today, Telegram tomorrow, a billboard the day after. If audience, offer (USP) and channels aren’t tied to one plan, every campaign starts from zero and no experience builds up.</p><h2>2. Lead cost and results aren’t measured</h2><p>Without CPL (cost per lead) and ROI for each channel, you can’t tell which money is working. In a performance approach every soum is measured.</p><h2>3. Leads never reach sales</h2><p>The most common leak: an enquiry comes in, the manager calls late, there’s no script, the client isn’t logged in the CRM — and is forgotten.</p><h2>What to do</h2><ul><li>Build the ad → call → sale funnel as one system</li><li>Log every lead in a CRM with automatic reminders</li><li>Give managers scripts, an objection library and KPIs</li><li>Review CPL, conversion and ROI every month</li></ul><p>At Salesway, once this chain was built, lead-to-client conversion doubled.</p>"
+  ],
+  [
+   "Sales",
+   "A sales department in 30 days",
+   "Structure, scripts, CRM and KPIs — a step-by-step guide.",
+   "<p>Money goes into marketing, but without a sales system it’s wasted. Building a sales department from scratch follows these stages.</p><h2>Week 1: analysis and structure</h2><p>Study the product, audience and sales cycle. Define the structure and roles: who takes leads, who closes, who controls.</p><h2>Week 2: scripts, KPIs and motivation</h2><p>Create scripts for your business model, an objection library, KPIs and a results-linked bonus system.</p><h2>Week 3: CRM and automation</h2><p>Set up the CRM: lead → client → offer → deal, with automated reminders and reports.</p><h2>Week 4: training and launch</h2><p>Managers are trained hands-on and the department goes live. Over the next 1–2 months the system is monitored and stabilised.</p><ul><li>Outcome: a sales department that runs without the owner and is managed by numbers</li><li>A monitoring dashboard and regular reports for leadership</li></ul>"
+  ],
+  [
+   "Management",
+   "A business that grows without its owner",
+   "Stepping out of operations through delegation and reporting.",
+   "<p>Many entrepreneurs become the busiest employee in their own business: every decision and every problem goes through the owner. The result: no time for strategy and growth.</p><h2>Delegation and authority</h2><p>First, write down who makes which decisions. Job descriptions and SOPs replace the habit of “asking the owner”.</p><h2>Middle managers</h2><p>Prepare department heads and tie their motivation to results — then the team runs operations.</p><h2>Dashboard and reports</h2><p>The owner doesn’t need to be in the office every day: key metrics live in a dashboard, and weekly and monthly reports arrive automatically.</p><ul><li>The owner works on the business, not in it</li><li>Decisions are made by the system</li><li>Revenue keeps growing without the owner</li></ul>"
+  ]
+ ],
+ "J": [
+  [
+   "Marketing · full-time",
+   "Paid ads specialist",
+   "Results-driven campaigns on Meta, Google and TikTok."
+  ],
+  [
+   "Sales · on-site",
+   "Sales trainer",
+   "Training and coaching managers at client companies."
+  ],
+  [
+   "IT · full-time",
+   "CRM integrator",
+   "Implementing and automating amoCRM and Bitrix24."
+  ]
+ ],
+ "AQ": [
+  [
+   "marketing",
+   "Do you have a written marketing strategy — audience, offer (USP) and channels?"
+  ],
+  [
+   "marketing",
+   "Do you know the cost per lead (CPL) for each ad channel?"
+  ],
+  [
+   "sotuv",
+   "Do your sales managers work from written scripts and an objection library?"
+  ],
+  [
+   "sotuv",
+   "Does your sales team have KPIs and results-linked motivation?"
+  ],
+  [
+   "it",
+   "Are all leads and clients tracked in a CRM?"
+  ],
+  [
+   "it",
+   "Can you get key reports in one click, without collecting them by hand?"
+  ],
+  [
+   "tizim",
+   "Do you have written SOPs and job descriptions for core processes?"
+  ],
+  [
+   "tizim",
+   "If you were away for 2 weeks, would the business run as usual?"
+  ],
+  [
+   "hr",
+   "Do you hire through structured stages (tests, interviews, trial day)?"
+  ],
+  [
+   "hr",
+   "Are staff trained regularly, and are training results measured?"
+  ]
+ ],
+ "AREA": [
+  "Marketing",
+  "Sales",
+  "IT",
+  "Systems",
+  "HR"
+ ],
+ "PRIV": {
+  "t": "Privacy policy",
+  "i": "This policy explains how personal data submitted through this website is collected, used and protected.",
+  "s": [
+   [
+    "What we collect",
+    "The name, phone number, chosen service, consultation time and message you enter in the form."
+   ],
+   [
+    "Why",
+    "To respond to your request, arrange a consultation and contact you."
+   ],
+   [
+    "Third parties",
+    "We do not sell or share your data with third parties, except where required by law."
+   ],
+   [
+    "Retention",
+    "Data is kept until its purpose is fulfilled or until you ask us to delete it."
+   ],
+   [
+    "Analytics and cookies",
+    "Tools such as Google Analytics, Yandex Metrica and Meta Pixel may use cookies to measure how the site is used."
+   ],
+   [
+    "Your rights",
+    "You may request to view, correct or delete your data."
+   ],
+   [
+    "Law",
+    "Data is processed in accordance with the personal data legislation of the Republic of Uzbekistan."
+   ]
+  ],
+  "c": "Contact",
+  "n": "This is template text — have it reviewed by a lawyer before launch."
+ },
+ "UI": {
+  "more": "Tap for details",
+  "home": "Home",
+  "svc": "Services",
+  "cases": "Results",
+  "blog": "Blog",
+  "problem": "Problem",
+  "solution": "Our solution",
+  "process": "Process",
+  "result": "Result",
+  "benefits": "Benefits",
+  "ctaSvc": "Consultation on this service",
+  "ctaH": "Let’s work out together which solution your business needs",
+  "ctaH2": "Let’s build results like this in your business",
+  "prev": "Previous",
+  "next": "Next",
+  "caseOpen": "Open the full case →",
+  "works": "What we did",
+  "proof": "Evidence",
+  "proofSlot": "Ad account screenshot, chart or client video",
+  "ba": "Oil Bank: at the start and after 1 month",
+  "before": "Start",
+  "after": "After 1 month",
+  "baRows": [
+   [
+    "Customers per day",
+    5,
+    16.5,
+    "4–6",
+    "15–18"
+   ],
+   [
+    "Average order, k soum",
+    220,
+    280,
+    "220",
+    "280"
+   ],
+   [
+    "Ad conversion, %",
+    12,
+    43,
+    "12%",
+    "43%"
+   ],
+   [
+    "Clients in CRM, %",
+    0,
+    100,
+    "0%",
+    "100%"
+   ],
+   [
+    "Monthly sales, M soum",
+    50,
+    200,
+    "~50",
+    "200"
+   ]
+  ],
+  "mLeads": "leads",
+  "mConv": "conversion",
+  "mBudget": "budget",
+  "mRev": "revenue",
+  "read": "Read →",
+  "apply": "Apply →",
+  "notsure": "Not sure yet",
+  "vac": "Job application",
+  "pos": "Position: ",
+  "eName": "Please enter your name.",
+  "ePhone": "Please enter your full phone number.",
+  "eCons": "Please tick the consent box.",
+  "iPhone": "Phone",
+  "iTg": "Telegram",
+  "iIg": "Instagram",
+  "iAddr": "Address",
+  "iHours": "Hours",
+  "iMap": "Open in maps →",
+  "fCall": "Call us",
+  "fTg": "Message on Telegram",
+  "fIg": "Instagram",
+  "fReq": "Leave a request",
+  "fdL": "Founder",
+  "fdSlot": "Founder or CEO photo",
+  "fdText": "The founder’s name, role and a short message to clients will go here.",
+  "rvSlot": "Client review — text or video",
+  "qN": "Question",
+  "yes": "Yes",
+  "part": "Partly",
+  "no": "No",
+  "qBack": "← Previous question",
+  "qRes": "Your systematisation level",
+  "tLow": "The business runs mostly on the owner’s effort — systematisation is your biggest growth lever.",
+  "tMid": "The foundation is there, but a few departments lack systems — and they’re holding growth back.",
+  "tHigh": "Your business is well systematised — time to scale and automate.",
+  "qRec": "We recommend",
+  "qAgain": "Start over",
+  "qSend": "Get a free strategy based on this result",
+  "qIntro": "Two questions per area. Answers are scored in your browser only and are not sent anywhere.",
+  "qMsg": "Business audit result: ",
+  "cLeads": "Expected leads per month",
+  "cClients": "New clients",
+  "cRev": "Estimated sales",
+  "cRoi": "Relative to budget",
+  "cNote": "Based on real figures from our 10 projects: cost per lead ${a}–${b}, conversion {c}–{d}%. This is an estimate, not a guarantee — results depend on the industry and product.",
+  "cCta": "Consultation on this estimate",
+  "cMsg": "Calculator: budget ${b}/month, average order ${c}",
+  "dows": [
+   "Sun",
+   "Mon",
+   "Tue",
+   "Wed",
+   "Thu",
+   "Fri",
+   "Sat"
+  ],
+  "mons": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May",
+   "Jun",
+   "Jul",
+   "Aug",
+   "Sep",
+   "Oct",
+   "Nov",
+   "Dec"
+  ],
+  "mDark": "Switch to dark mode",
+  "mLight": "Switch to light mode",
+  "title": "Imperator Biznes — marketing, sales, IT, HR and business systems",
+  "privL": "Legal",
+  "contact": "Contact"
+ }
+}
