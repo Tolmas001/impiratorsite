@@ -9,7 +9,7 @@ const MOON = <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" />;
 export function Nav() {
   const { lang, setLang, u } = useI18n();
   const [open, setOpen] = useState(false);
-  const [mode, setMode] = useState(() => document.documentElement.dataset.mode || 'dark');
+  const [mode, setMode] = useState(() => document.documentElement.dataset.mode || 'light');
   useEffect(() => {
     document.documentElement.dataset.mode = mode;
     try { localStorage.setItem('imp-mode', mode); } catch {}
