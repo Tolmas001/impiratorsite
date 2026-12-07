@@ -6,7 +6,7 @@ export const CFG = {
   instagram: '',            // 'imperator.biznes'
   address: '', hours: '', mapUrl: '',
   legalName: '',            // yuridik nom, maxfiylik siyosati uchun
-  api: '/api',              // backend manzili (boshqa domenda bo‘lsa: 'https://api.domen.uz/api')
+  api: import.meta.env.VITE_API_URL || '/api', // imperatorsever manzili, masalan https://api.imperator.uz/api — .env dagi VITE_API_URL dan olinadi
   founder: { name: '', role: '', photo: '', text: '' },
   logos: {},                // { 'Salesway': '/logos/salesway.png', ... } — fayllarni public/ ga qo‘ying
   reviews: [],              // [{ name, role, company, text, photo, video }]
