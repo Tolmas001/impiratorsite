@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect } from 'react';
+import { useEffect } from 'react';
 import { useI18n } from './lib/i18n.jsx';
 import { usePath, match, navigate, scrollToId } from './lib/router.jsx';
 import { useReveal } from './lib/hooks.js';
@@ -6,7 +6,6 @@ import { trackPage } from './lib/analytics.js';
 import { Nav, Footer, Fab } from './components/Layout.jsx';
 import { Home, ServicePage, CasePage, BlogPage, PrivacyPage, NotFound } from './pages/Pages.jsx';
 
-const Admin = lazy(() => import('./pages/Admin.jsx'));
 
 function resolve(path) {
   let m;
@@ -15,7 +14,6 @@ function resolve(path) {
   if ((m = match('/keys/:slug', path))) return { el: <CasePage slug={m.slug} />, key: path };
   if ((m = match('/blog/:slug', path))) return { el: <BlogPage slug={m.slug} />, key: path };
   if (path === '/maxfiylik') return { el: <PrivacyPage />, key: path };
-  if (path === '/admin') return { el: <Suspense fallback={null}><Admin /></Suspense>, key: path, bare: true };
   return { el: <NotFound />, key: '404' };
 }
 
@@ -59,7 +57,6 @@ export default function App() {
     return () => document.removeEventListener('click', onClick);
   }, []);
 
-  if (route.bare) return route.el;
   return (
     <>
       <Nav />
