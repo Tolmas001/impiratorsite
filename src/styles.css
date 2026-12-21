@@ -28,7 +28,7 @@ p{margin:0}a{color:inherit}
 .wm .tile{width:34px;height:34px}.wm .lg{height:22px}
 .lng{display:flex;border:1px solid var(--hl);border-radius:999px;padding:3px;flex:none}.lng button{background:none;border:0;color:var(--ink2);font:600 12px Sora,"Golos Text",sans-serif;letter-spacing:.1em;min-width:32px;min-height:32px;border-radius:999px;cursor:pointer}.lng button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .tg{width:40px;height:40px;border-radius:50%;border:1px solid var(--hl);background:none;color:var(--ink);cursor:pointer;display:grid;place-items:center;flex:none;transition:border-color .2s}.tg:hover{border-color:var(--am)}.tg svg{width:18px;height:18px}
-@media(max-width:900px){.tg{margin-left:0}}.wm i{color:var(--am);font-style:normal}
+@media(max-width:1180px){.tg{margin-left:0}}.wm i{color:var(--am);font-style:normal}
 .links{display:flex;gap:22px;margin-left:auto}
 .links a{font:500 12px Sora,"Golos Text",sans-serif;text-transform:uppercase;letter-spacing:.14em;text-decoration:none;color:var(--ink2);padding:12px 0;transition:color .2s}
 .links a:hover{color:var(--am)}
@@ -36,7 +36,7 @@ p{margin:0}a{color:inherit}
 .pill:hover{border-color:var(--am);color:var(--am)}
 .mb{display:none;margin-left:auto;background:none;border:1px solid var(--hl);color:var(--ink);border-radius:999px;min-height:40px;padding:0 16px;font:600 12px Sora,"Golos Text",sans-serif;text-transform:uppercase;letter-spacing:.14em;cursor:pointer}
 @media(max-width:560px){.wm>span:last-child{display:none}.nav{gap:10px}.lng button{min-width:28px}}
-@media(max-width:900px){.mb{display:block}.nav>.pill{display:none}.links{display:none;position:absolute;top:58px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg2);border-bottom:1px solid var(--hl);padding:8px max(4vw,18px) 16px}.links.open{display:flex}.links a{padding:14px 0;border-bottom:1px solid var(--hl)}}
+@media(max-width:1180px){.mb{display:block}.nav>.pill{display:none}.links{display:none;position:absolute;top:58px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg2);border-bottom:1px solid var(--hl);padding:8px max(4vw,18px) 16px}.links.open{display:flex}.links a{padding:14px 0;border-bottom:1px solid var(--hl)}}
 .meta{position:absolute;left:max(4vw,18px);right:max(4vw,18px);display:flex;justify-content:space-between;gap:16px;z-index:2}
 .meta.t{top:78px}.meta.b{bottom:26px;align-items:flex-end}
 .meta p{max-width:34ch}
@@ -393,3 +393,5 @@ html:not(.mo) .portal{height:100svh}html:not(.mo) :is(.mark,.meta){display:none}
 @media(min-width:900px){.mo .end{right:auto;bottom:auto;top:50%;translate:0 -46%;width:min(40vw,600px);justify-items:start;text-align:left}.mo .end .acts{justify-content:flex-start}.mo .end>p:not(.endh){max-width:42ch}.mo .end .endh{font-size:clamp(28px,3.5vw,56px)}.mo .veil{background:radial-gradient(ellipse 80% 75% at 50% 48%,transparent 45%,rgba(5,9,11,.8) 100%),linear-gradient(90deg,rgba(5,9,11,calc(.95*var(--end,1))) 30%,transparent 56%)}}
 .art li{padding:4px 0}.art li::marker{color:var(--am)}.art b{color:var(--ink);font-weight:600}.art a{color:var(--ink);text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:4px}
 html[lang=ru] :is(.page h1,.art h2){font-family:Unbounded,Syne,sans-serif}
+/* Headerdagi so'z: baland va ingichka harflar */
+.wm>span:last-child{font:700 31px/1 Antonio,"Arial Narrow",sans-serif;letter-spacing:.035em;white-space:nowrap;position:relative;top:3px}
