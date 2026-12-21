@@ -31,6 +31,7 @@ export default function About() {
           <g fill="none" stroke="#EDE7DC" strokeOpacity=".5"><circle cx="200" cy="200" r="150" /><circle cx="200" cy="200" r="118" strokeDasharray="3 9" /><circle cx="200" cy="200" r="70" /></g>
           <g stroke="#FFCF13" strokeOpacity=".55" strokeWidth="2">{SPOKES.map((s, i) => <line key={i} x1={s[0]} y1={s[1]} x2={s[2]} y2={s[3]} />)}</g>
           <circle cx="200" cy="200" r="22" fill="none" stroke="#5fa4ab" strokeWidth="2" />
+          {[0, 1, 2, 3, 4].map(i => <g key={i} className="sat" style={{ '--i': i }}><circle cx="200" cy={i % 2 ? 82 : 50} r={i % 2 ? 6 : 9} fill={i % 2 ? '#5fa4ab' : '#FFCF13'} /></g>)}
         </svg>
       </div>
       <div className="wrap">
@@ -41,7 +42,7 @@ export default function About() {
         <div className="cols2">
           <div>
             <T as="p" k="k7" className="lbl rv" />
-            <div className="rows" style={{ marginTop: 16 }}>
+            <div className="rows line" data-line style={{ marginTop: 16 }}>
               {STEPS.map(([n, a, b]) => <div className="rv" key={n}><span>{n}</span><div><T as="b" k={a} /><T as="p" k={b} /></div></div>)}
             </div>
           </div>

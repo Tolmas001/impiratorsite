@@ -4,6 +4,7 @@ import { Link, navigate } from '../lib/router.jsx';
 import { usePrefill } from '../lib/prefill.jsx';
 import { CFG, CASE_SLUGS, BLOG_SLUGS } from '../config.js';
 import { useServices } from '../components/Services.jsx';
+import { Marquee } from '../components/Fx.jsx';
 import Portal from '../components/Portal.jsx';
 import About from '../components/About.jsx';
 import Services from '../components/Services.jsx';
@@ -15,10 +16,12 @@ export function Home() {
   return (
     <>
       <Portal />
+      <Marquee />
       <About />
       <Services />
       <Results />
       <Trust />
+      <Marquee flip />
       <Tools />
       <Lists />
       <Contact />
@@ -123,19 +126,25 @@ export function CasePage({ slug }) {
   );
 }
 
+const readMin = html => Math.max(1, Math.round(html.replace(/<[^>]+>/g, ' ').trim().split(/\s+/).length / 160));
+
 export function BlogPage({ slug }) {
   const { d, u } = useI18n();
-  const b = d.B[BLOG_SLUGS.indexOf(slug)];
+  const i = BLOG_SLUGS.indexOf(slug), b = d.B[i], n = BLOG_SLUGS.length, p = (i - 1 + n) % n, q = (i + 1) % n;
   useTitle(b ? b[1] : '404');
   if (!b) return <NotFound />;
   return (
     <main className="page" tabIndex={-1}>
       <Crumb to="#blog" label={u('blog')} />
-      <p className="lbl rv" style={{ marginTop: 22, color: 'var(--te2)' }}>{b[0]}</p>
+      <p className="lbl rv" style={{ marginTop: 22, color: 'var(--te2)' }}>{b[0]} · {readMin(b[3])} {u('rt')}</p>
       <h1 className="rv" style={{ marginTop: 12 }}>{b[1]}</h1>
       <p className="lead rv">{b[2]}</p>
-      <Html as="article" className="art rv" html={b[3]} />
+      <Html as="article" className="art" html={b[3]} />
       <Cta title={u('ctaH')} />
+      <nav className="pnav">
+        <Link to={'/blog/' + BLOG_SLUGS[p]}><span className="lbl">← {u('prev')}</span><b>{d.B[p][1]}</b></Link>
+        <Link to={'/blog/' + BLOG_SLUGS[q]}><span className="lbl">{u('next')} →</span><b>{d.B[q][1]}</b></Link>
+      </nav>
     </main>
   );
 }

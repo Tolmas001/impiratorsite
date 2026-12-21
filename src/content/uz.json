@@ -1,14 +1,14 @@
 {
  "t": {
   "k68": "Menyu",
-  "k69": "<a href=\"#xizmatlar\">Xizmatlar</a><a href=\"#haqimizda\">Biz haqimizda</a><a href=\"#natijalar\">Natijalar</a><a href=\"#blog\">Blog</a><a href=\"#vakansiya\">Vakansiya</a><a href=\"#aloqa\">Aloqa</a>",
+  "k69": "<a href=\"#xizmatlar\">Xizmatlar</a><a href=\"#haqimizda\">Biz haqimizda</a><a href=\"#natijalar\">Natijalar</a><a href=\"#blog\">Blog</a><a href=\"#aloqa\">Aloqa</a>",
   "k70": "Konsultatsiya",
-  "k0": "Marketing · Sotuv · IT · Tizim · HR",
+  "k0": "Marketing · Sotuv",
   "k1": "O‘zbekiston bozori uchun",
   "k2": "Biznes imperiyasini birgalikda quramiz.",
   "k3": "<b>Biz haqimizda</b> · Imperator Biznes",
   "k4": "Biznes o‘sishi uchun faqat reklama yoki sotuv yetmaydi — <em>to‘liq tizim, strategiya va jamoa</em> kerak.",
-  "k5": "Imperator Biznes O‘zbekistondagi tadbirkorlar uchun biznesni rivojlantirish, tizimlashtirish va avtomatlashtirishga ixtisoslashgan. Har bir mijoz biznesini asosdan tahlil qilamiz, muammo ildizini topamiz va natijaga javob beradigan tizimni joriy qilamiz. Maslahat bilan cheklanmaymiz — o‘zgarishlarni birga joriy qilamiz.",
+  "k5": "Imperator Biznes O‘zbekistondagi tadbirkorlar uchun marketing va sotuvni rivojlantirishga ixtisoslashgan. Har bir mijoz biznesini asosdan tahlil qilamiz, muammo ildizini topamiz va natijaga javob beradigan tizimni joriy qilamiz. Maslahat bilan cheklanmaymiz — o‘zgarishlarni birga joriy qilamiz.",
   "k6": "O‘zbekistondagi tadbirkorni haqiqiy tizimli biznes egasiga aylantirish — bizning maqsadimiz va milliy biznes madaniyatini yangi bosqichga ko‘tarish missiyamiz.",
   "k7": "Biz qanday ishlaymiz",
   "k8": "Tahlil",
@@ -16,7 +16,7 @@
   "k10": "Strategiya",
   "k11": "Muammo ildizi va KPI bilan o‘lchanadigan yo‘l xaritasi.",
   "k12": "Amalga oshirish",
-  "k13": "Reklama, sotuv, CRM, jamoa va tizimni o‘zimiz joriy qilamiz.",
+  "k13": "Reklama, sotuv jarayoni va savdo jamoasini o‘zimiz yo‘lga qo‘yamiz.",
   "k14": "Natija",
   "k15": "Oylik hisobot, tahlil va optimallashtirish — natija barqaror bo‘lguncha.",
   "k16": "Qadriyatlarimiz",
@@ -25,7 +25,7 @@
   "k19": "Har bir loyiha — raqam, o‘sish va fakt.",
   "k20": "II",
   "k21": "Tizimlilik",
-  "k22": "Marketing → sotuv → HR → IT → moliya.",
+  "k22": "Marketing → sotuv → hisobot → o‘sish.",
   "k23": "III",
   "k24": "Halollik va ochiqlik",
   "k25": "Real natija va o‘lchanadigan KPI.",
@@ -35,14 +35,14 @@
   "k29": "V",
   "k30": "Innovatsiya",
   "k31": "Texnologiya bilan biznesni soddalashtiramiz va tezlashtiramiz.",
-  "k32": "Marketingdan HR’gacha bitta tizimda",
+  "k32": "Marketing va sotuv bitta jamoada",
   "k33": "Tajribali amaliy mutaxassislar",
   "k34": "Shaxsiy yondashuv va doimiy hamkorlik",
   "k35": "Har loyihada natija KPI’si",
   "k36": "O‘zbekiston bozoriga moslashgan yechimlar",
-  "k37": "<b>Xizmatlarimiz</b> · 5 yo‘nalish, 19 xizmat",
-  "k38": "Biznesning har bir bo‘limi uchun amaliy yechim",
-  "k39": "Marketing, sotuv, IT, tizimlashtirish va HR — har bir xizmat “muammo → yechim → jarayon → natija” tartibida quriladi. Kartani chetga tashlab varaqlang, bosib batafsil o‘qing.",
+  "k37": "<b>Xizmatlarimiz</b> · 2 yo‘nalish, 10 xizmat",
+  "k38": "Marketing va sotuv uchun amaliy yechimlar",
+  "k39": "Marketing va sotuv — har bir xizmat “muammo → yechim → jarayon → natija” tartibida quriladi. Kartani chetga tashlab varaqlang, bosib batafsil o‘qing.",
   "k40": "Batafsil o‘qish",
   "k41": "Konsultatsiya olish",
   "k42": "Torting yoki ← → tugmalari",
@@ -65,7 +65,7 @@
   "tr.l1": "<b>Mijozlarimiz</b> · ular bizga ishonch bildirgan",
   "tr.l2": "<b>Sharhlar</b> · mijozlar o‘z so‘zlari bilan",
   "tl.l": "<b>Bepul vositalar</b> · 2 daqiqada",
-  "tl.h": "Biznesingiz qanchalik tizimlashgan?",
+  "tl.h": "Marketing va sotuvingiz qanchalik kuchli?",
   "tl.t1": "Biznes audit testi",
   "tl.t2": "Natija kalkulyatori",
   "cl.b": "Oylik reklama byudjeti",
@@ -88,7 +88,7 @@
   "f.send": "So‘rov yuborish",
   "f.ok": "Rahmat! So‘rovingiz qabul qilindi — tez orada siz bilan bog‘lanamiz.",
   "k71": "Biznes imperiyasini birgalikda quramiz.",
-  "k72": "Egasiz ham o‘sadigan, raqam bilan boshqariladigan biznes — marketing, sotuv, IT, HR va tizim bir jamoada.",
+  "k72": "Raqam bilan boshqariladigan, barqaror o‘sadigan biznes — marketing va sotuv bir jamoada.",
   "k73": "<a class=\"btn\" href=\"#aloqa\">Konsultatsiya olish</a><a class=\"btn o\" href=\"#xizmatlar\">Xizmatlar</a>",
   "k74": "Xizmatlar",
   "k75": "Biz haqimizda",
@@ -355,223 +355,6 @@
      ]
     }
    ]
-  },
-  {
-   "id": "it",
-   "name": "IT xizmatlari",
-   "intro": "Jarayonlarni raqamlashtirib, inson xatosini kamaytiramiz va samaradorlikni 3 barobar oshiramiz.",
-   "sum": "Imperator IT Solutions: har bir jarayon nazoratda, har bir mijoz tizimda. 1 yillik texnik qo‘llab-quvvatlash.",
-   "items": [
-    {
-     "t": "CRM va biznes avtomatlashtirish",
-     "s": "Bitrix24, amoCRM yoki maxsus CRM — lid’dan sotuvgacha nazorat.",
-     "p": null,
-     "y": "Savdo, marketing va servisni yagona CRM’da birlashtiramiz.",
-     "yl": "Maqsad",
-     "j": [
-      "Bitrix24, amoCRM yoki maxsus CRM joriy etish",
-      "Bo‘limlarni integratsiya qilish",
-      "Avtomatik voronka: lid → mijoz → taklif → bitim",
-      "KPI va moliyaviy ko‘rsatkichlarni real vaqtda kuzatish",
-      "SMS/email va eslatmalar avtomatizatsiyasi"
-     ],
-     "r": [
-      "Mijozlar bazasi tartibga tushadi",
-      "Har bir lid nazoratda",
-      "Hisobotlar bir tugma bilan",
-      "Yo‘qotilgan mijozlar 60% gacha kamayadi",
-      "Rahbar biznesni onlayn kuzatadi"
-     ],
-     "a": [
-      "Xodimlarga to‘liq o‘qituv",
-      "CRM + sayt + bot + reklama integratsiyasi"
-     ]
-    },
-    {
-     "t": "Web-sayt va internet-magazin",
-     "s": "Vizitka emas — sotuv olib keladigan sayt.",
-     "p": null,
-     "y": "Brend imijini mustahkamlovchi, qulay va sotuv olib keluvchi veb-resurs.",
-     "yl": "Maqsad",
-     "j": [
-      "UI/UX dizayn",
-      "SEO: Google va Yandex",
-      "Click, Payme, Stripe integratsiyasi",
-      "Mobilga moslashuvchan dizayn",
-      "Google Analytics, Meta Pixel"
-     ],
-     "r": [
-      "Sayt savdoga ishlaydi",
-      "Tashrif buyuruvchilar mijozga aylanadi",
-      "Kompaniya nufuzli ko‘rinadi"
-     ],
-     "a": [
-      "Ishga tushirish va texnik qo‘llab-quvvatlash"
-     ]
-    },
-    {
-     "t": "Telegram bot, mobil ilova, platformalar",
-     "s": "24/7 ishlaydigan buyurtma, xizmat va boshqaruv tizimlari.",
-     "p": null,
-     "y": "Biznes jarayoniga mos raqamli mahsulot: bot, ilova yoki ichki platforma.",
-     "yl": "Maqsad",
-     "j": [
-      "Telegram bot: buyurtma, savdo, xodim nazorati",
-      "Mobil ilova: Android va iOS",
-      "Maxsus platforma: CRM, ERP, LMS, HRM"
-     ],
-     "r": [
-      "24/7 ishlaydigan xizmat tizimi",
-      "Mijozlarga qulay interfeys",
-      "Avtomatik buyurtma va bildirishnomalar"
-     ],
-     "a": [
-      "Dizayn, backend, test va joriy etish bir jamoada"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tizim",
-   "name": "Tizimlashtirish",
-   "intro": "Biznesni rahbarga bog‘liq bo‘lmagan, har bir bo‘limi o‘z vazifasini bajaradigan avtonom tizimga aylantiramiz.",
-   "sum": "Imperator Consulting: 3 oylik kuzatuv va qo‘llab-quvvatlash, yakunda “Biznes tizimlashtirish yo‘l xaritasi”.",
-   "items": [
-    {
-     "t": "Konsultatsiya va audit",
-     "s": "Sotuv, marketing, IT, HR, moliya va servis — to‘liq diagnostika.",
-     "p": null,
-     "y": "Biznesning “tizim xaritasi”: kim, qachon, nima va qanday javobgar.",
-     "yl": "Maqsad",
-     "j": [
-      "Suhbat va ma’lumot yig‘ish",
-      "Ichki jarayonlar tahlili",
-      "SWOT tahlil",
-      "Yakuniy hisobot va strategik yo‘l xaritasi"
-     ],
-     "r": [
-      "Aniq diagnostika: muammo va imkoniyatlar",
-      "Har bir bo‘limning ishlash modeli",
-      "Bosqichma-bosqich reja"
-     ],
-     "a": [
-      "Rahbar uchun shaxsiy konsultatsiya sessiyalari"
-     ]
-    },
-    {
-     "t": "Biznesni to‘liq tizimlashtirish",
-     "s": "SOP, reglamentlar, KPI va monitoring — mexanizm kabi ishlaydigan kompaniya.",
-     "p": "Tartibsizlik va inson omili biznesni sekinlashtiradi.",
-     "y": "Lavozim yo‘riqnomalari, reglamentlar, SOP, KPI va CRM/HRM/moliya monitoringini joriy qilamiz.",
-     "j": [
-      "Audit asosida tizim loyihasi",
-      "Struktura va jarayonlarni avtomatlashtirish",
-      "KPI integratsiyasi",
-      "Trening va adaptatsiya",
-      "Monitoring va qo‘llab-quvvatlash"
-     ],
-     "r": [
-      "Har bir bo‘lim aniq me’yorda ishlaydi",
-      "Xodimlar mustaqil qaror qabul qiladi",
-      "Rahbarsiz ham biznes davom etadi",
-      "Samaradorlik 2–3 barobar oshadi"
-     ],
-     "a": [
-      "3 oylik kuzatuv kafolati"
-     ]
-    },
-    {
-     "t": "Egani operatsion ishlardan chiqarish",
-     "s": "Egasi biznesda emas — biznes ustida ishlaydi.",
-     "p": "Rahbar vaqtini kundalik operatsion ishlarga sarflaydi, strategiyaga vaqt qolmaydi.",
-     "y": "Delegatsiya, o‘rta bo‘g‘in menejerlari, dashboard va hisobot tizimi orqali egani “strategik lider”ga aylantiramiz.",
-     "j": [
-      "Egani kunlik jarayonlardan bosqichma-bosqich chiqarish",
-      "Bo‘lim rahbarlarini tayyorlash va motivatsiya",
-      "Monitoringni avtomatlashtirish",
-      "Natijani kuzatish va barqarorlashtirish"
-     ],
-     "r": [
-      "Kompaniya strategik qarorlar asosida rivojlanadi",
-      "Tizim rahbarsiz ham foyda keltiradi",
-      "Egaga vaqt va erkinlik qaytadi"
-     ],
-     "a": [
-      "Haftalik va oylik rahbar hisobotlari"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "hr",
-   "name": "HR",
-   "intro": "Kuchli jamoa — kuchli biznes poydevori. Har bir lavozimda “to‘g‘ri odam”.",
-   "sum": "Imperator HR Consulting: “To‘g‘ri odam — to‘g‘ri natija.” 1 oylik kuzatuv va tahlil.",
-   "items": [
-    {
-     "t": "Malakali xodimlarni topish",
-     "s": "Headhunting, psixotest, 3 bosqichli intervyu va sinov kuni.",
-     "p": null,
-     "y": "Har bir lavozim uchun kompaniya qadriyatlariga mos, natijaga ishlaydigan kadr.",
-     "yl": "Maqsad",
-     "j": [
-      "Lavozim profili va kompetensiya modeli",
-      "E’lon va nomzodlar bazasi (headhunting)",
-      "Psixotestlar, HR + texnik + madaniyat intervyulari",
-      "Sinov kuni (try-day) va onboarding"
-     ],
-     "r": [
-      "Har bir bo‘limga mos xodim",
-      "Kadrlar almashinuvi −40% gacha",
-      "Yangi xodim 2–3 haftada natija beradi"
-     ],
-     "a": [
-      "HR diagnostika hisoboti"
-     ]
-    },
-    {
-     "t": "Xodimlarni o‘qitish va rivojlantirish",
-     "s": "Sotuvchi, marketolog va rahbarlar uchun maxsus modullar.",
-     "p": null,
-     "y": "Jamoani zamonaviy bilim, soft/hard skills va natijali ish uslubi bilan ta’minlash.",
-     "yl": "Maqsad",
-     "j": [
-      "Joriy darajani baholash",
-      "Trening dasturini ishlab chiqish",
-      "O‘qitish va amaliy mashg‘ulotlar",
-      "Natijani o‘lchash (pre/post-test)"
-     ],
-     "r": [
-      "Malaka +50–70% gacha",
-      "Motivatsiya va ishonch ortadi",
-      "Har bir xodim lavozimida natija beradi"
-     ],
-     "a": [
-      "KPI asosida rivojlanish tizimi"
-     ]
-    },
-    {
-     "t": "HR bo‘limini 0 dan qurish",
-     "s": "Tuzilma, reglament, KPI va korporativ madaniyat.",
-     "p": null,
-     "y": "HR funksiyasini tizimli yo‘lga qo‘yish va avtomatlashtirish.",
-     "yl": "Maqsad",
-     "j": [
-      "HR strategiyasi",
-      "Ishga qabul, baholash, motivatsiya reglamentlari",
-      "CRM/ERP orqali avtomatlashtirish",
-      "HR jamoasini o‘qitish va monitoring"
-     ],
-     "r": [
-      "Mustaqil ishlaydigan HR bo‘lim",
-      "Barqaror motivatsiya",
-      "Odamlar orqali o‘sadigan kompaniya"
-     ],
-     "a": [
-      "Rahbarlar uchun HR menejment konsultatsiyasi"
-     ]
-    }
-   ]
   }
  ],
  "R": [
@@ -755,6 +538,42 @@
    "Egasi ishlamasa ham o‘sadigan biznes",
    "Delegatsiya va hisobot tizimi orqali operatsion ishlardan chiqish.",
    "<p>Ko‘p tadbirkorlar o‘z biznesining eng band xodimiga aylanib qoladi: har bir qaror, har bir muammo egasi orqali o‘tadi. Natijada strategiya va o‘sishga vaqt qolmaydi.</p><h2>Delegatsiya va vakolatlar</h2><p>Avval qaysi qarorlarni kim qabul qilishi aniq yoziladi. Lavozim yo‘riqnomalari va bo‘lim reglamentlari (SOP) “egadan so‘rash” odatini almashtiradi.</p><h2>O‘rta bo‘g‘in rahbarlari</h2><p>Bo‘lim rahbarlari tayyorlanadi va ularning motivatsiyasi natijaga bog‘lanadi — shunda operatsiyani jamoa yuritadi.</p><h2>Nazorat paneli va hisobotlar</h2><p>Ega har kuni ofisda bo‘lishi shart emas: asosiy ko‘rsatkichlar dashboard’da, haftalik va oylik hisobotlar avtomatik keladi.</p><ul><li>Egasi biznesda emas, biznes ustida ishlaydi</li><li>Qarorlar tizim asosida qabul qilinadi</li><li>Daromad egasiz ham o‘sishda davom etadi</li></ul>"
+  ],
+  [
+   "Marketing",
+   "Lid narxi va ROI qanday hisoblanadi",
+   "To‘rtta oddiy formula va haqiqiy loyiha misolida reklama foydasini tekshirish.",
+   "<p>Reklama ishlayaptimi yoki yo‘qmi — buni his bilan emas, to‘rtta raqam bilan aniqlash mumkin. Ularni hisoblash uchun oddiy jadval ham yetarli.</p><h2>To‘rtta asosiy formula</h2><ul><li><b>CPL</b> (bitta lid narxi) = reklama byudjeti ÷ lidlar soni</li><li><b>Konversiya</b> = mijozlar soni ÷ lidlar soni × 100%</li><li><b>CAC</b> (bitta mijoz narxi) = reklama byudjeti ÷ mijozlar soni</li><li><b>Daromad nisbati</b> = reklamadan kelgan daromad ÷ reklama byudjeti</li></ul><h2>Misol: Salesway loyihasi</h2><p>Byudjet $500, lidlar 130 ta, konversiya 40%, daromad $52 000. Demak, bitta lid taxminan $3.85 ga tushgan, 130 lidning 52 tasi mijozga aylangan, bitta mijoz esa $9.6 ga kelgan. Reklamaga sarflangan har 1 dollarga 104 dollar daromad to‘g‘ri keladi. Saytimizdagi “ROI” ko‘rsatkichi shu nisbatni bildiradi.</p><h2>Daromad hali foyda emas</h2><p>Bu nisbatda mahsulot tannarxi, ish haqi va boshqa xarajatlar hisobga olinmagan. Sof foydani bilish uchun daromaddan ularni ham ayiring. Marjasi past biznesda yuqori nisbat ham kam foyda berishi mumkin.</p><h2>Ko‘p uchraydigan xatolar</h2><ul><li>Faqat lid narxiga qarash: arzon lid sotib olmasa, u qimmat lid</li><li>Barcha kanallarni bitta raqamga qo‘shib yuborish</li><li>Takroriy va tasodifiy so‘rovlarni ham lid deb sanash</li><li>Mijoz qayerdan kelganini so‘ramaslik</li></ul><p>Birinchi qadam: o‘tgan oy uchun har bir kanal bo‘yicha shu to‘rtta raqamni yozib chiqing. Qaysi kanalga ko‘proq pul ajratish kerakligi odatda shu jadvalning o‘zidan ko‘rinadi.</p><p>Bu ishni jamoamizga topshirmoqchimisiz? Xizmat haqida: <a href=\"/xizmat/performance-marketing\">Performance marketing</a>.</p>"
+  ],
+  [
+   "SMM",
+   "Bir oylik kontent-reja qanday tuziladi",
+   "Har kuni “bugun nima joylaymiz?” deb o‘ylamaslik uchun oddiy tartib.",
+   "<p>Kontent-reja bo‘lmasa, sahifa ikki xil postdan iborat bo‘lib qoladi: aksiya va bayram tabrigi. Reja esa har bir postga aniq vazifa beradi.</p><h2>1. Avval savollarni yig‘ing</h2><p>Mijozlar menejerlarga eng ko‘p beradigan 20 ta savolni yozib oling: narx, muddat, kafolat, farqi nimada. Bu tayyor mavzular ro‘yxati, chunki odamlar aynan shuni bilmoqchi.</p><h2>2. Postlarni to‘rt turga ajrating</h2><ul><li><b>Foydali:</b> maslahat, tanlash bo‘yicha yo‘riqnoma, xatolar tahlili</li><li><b>Ishonch:</b> mijoz sharhi, bajarilgan ish, jarayon videosi</li><li><b>Tanishtiruv:</b> jamoa, ishlab chiqarish, kundalik ish</li><li><b>Sotuv:</b> taklif, narx, aniq chaqiriq</li></ul><h2>3. Haftalik ritm belgilang</h2><p>Haftasiga uchta yaxshi post har kungi shoshilinch postdan foydaliroq. Jamoangiz uzluksiz ushlab tura oladigan sur’atni tanlang va kunlarni oldindan belgilang.</p><h2>4. Bir kunda suratga oling</h2><p>Bir oylik videolarni bitta suratga olish kunida tayyorlash vaqt va pulni tejaydi. Buning uchun ssenariylar oldindan yozilgan bo‘lishi kerak.</p><h2>5. Oy oxirida tahlil qiling</h2><p>Layk emas, saqlash, ulashish, direktga yozish va arizalar soniga qarang. Eng yaxshi uchta mavzuni keyingi oyda boshqa shaklda takrorlang.</p><p>Bu ishni jamoamizga topshirmoqchimisiz? Xizmat haqida: <a href=\"/xizmat/smm\">SMM</a>.</p>"
+  ],
+  [
+   "Sotuv",
+   "“Qimmat” degan mijozga nima deyish kerak",
+   "Sotuv skripti tuzilishi va eng ko‘p uchraydigan to‘rtta e’tiroz.",
+   "<p>Skript — yodlab aytiladigan matn emas, suhbat xaritasi. U menejerga keyingi savolni eslatadi va har bir mijozga bir xil sifatda xizmat ko‘rsatishga yordam beradi.</p><h2>Suhbat tartibi</h2><ul><li>Salomlashish va qo‘ng‘iroq sababini aytish</li><li>Ehtiyojni aniqlash: savol berish va tinglash</li><li>Aynan shu ehtiyojga mos yechimni taklif qilish</li><li>E’tirozga javob berish</li><li>Keyingi qadamni sana va vaqti bilan kelishish</li></ul><h2>“Qimmat”</h2><p>Darrov chegirma bermang. Avval so‘rang: “Nimaga nisbatan qimmat tuyulyapti?” Javobga qarab yo farqni tushuntirasiz, yo byudjetga mos variant taklif qilasiz.</p><h2>“O‘ylab ko‘raman”</h2><p>Bu ko‘pincha aytilmagan savol borligini bildiradi. “Albatta. Qaror qilishingiz uchun yana qaysi ma’lumot kerak?” deb so‘rang va qayta bog‘lanish vaqtini belgilang.</p><h2>“Boshqalarda arzonroq”</h2><p>Raqobatchini yomonlamang. Taklif ichiga nima kirishini birga solishtiring: muddat, kafolat, xizmat, qo‘shimcha to‘lovlar.</p><h2>“Hozir vaqtim yo‘q”</h2><p>Suhbatni cho‘zmang. Ikkita aniq vaqt taklif qiling: “Bugun soat 17:00 qulaymi yoki ertaga 11:00?”</p><p>Har hafta bir nechta qo‘ng‘iroqni jamoa bilan tinglang va yangi e’tirozlarni bazaga qo‘shib boring. Skript shunday tirik qoladi.</p><p>Bu ishni jamoamizga topshirmoqchimisiz? Xizmat haqida: <a href=\"/xizmat/sotuv-trening\">Menejerlarni kuchli sotuvchiga aylantirish</a>.</p>"
+  ],
+  [
+   "Brending",
+   "Biznesga nom tanlash: 7 ta tekshiruv",
+   "Nomni bosmaxonaga berishdan oldin nimalarni tekshirish kerak.",
+   "<p>Nomni keyin almashtirish qimmatga tushadi: peshtoq, qadoq, sahifalar, hujjatlar va mijozlarning xotirasi. Shuning uchun uni boshida tekshirgan ma’qul.</p><h2>Tekshiruv ro‘yxati</h2><ul><li><b>Aytilishi:</b> telefonda bir marta aytganda tushunarlimi?</li><li><b>Yozilishi:</b> eshitgan odam uni xatosiz yoza oladimi?</li><li><b>Ma’nosi:</b> o‘zbek, rus va ingliz tillarida noqulay ma’no bermaydimi?</li><li><b>Farqi:</b> sohangizdagi boshqa nomlar bilan adashtirilmaydimi?</li><li><b>Kengayishi:</b> yangi mahsulot yoki shahar qo‘shilsa ham mos keladimi?</li><li><b>Bo‘shligi:</b> domen va ijtimoiy tarmoqdagi nomlar bandmi?</li><li><b>Huquqi:</b> tovar belgisi sifatida ro‘yxatdan o‘tkazish mumkinmi?</li></ul><h2>Qanday tanlash kerak</h2><p>30–50 ta variant yozing, ro‘yxat bo‘yicha 3–5 tasini qoldiring. Keyin ularni do‘stlarga emas, bo‘lajak mijozlarga ko‘rsating va bir kundan keyin qaysi birini eslab qolganini so‘rang.</p><h2>Nomdan keyin nima keladi</h2><p>Nom brendning boshlanishi, xolos. Uni pozitsiya (kim uchun va nimasi bilan boshqacha), logotip, ranglar va muloqot ohangi to‘ldiradi. Bularning hammasi bitta brendbukda yozilsa, har bir dizayner bir xil ishlaydi.</p><p>Tovar belgisi bo‘yicha yakuniy qarorni mutaxassis bilan maslahatlashib qabul qiling.</p><p>Bu ishni jamoamizga topshirmoqchimisiz? Xizmat haqida: <a href=\"/xizmat/branding-naming\">Branding va naming</a>.</p>"
+  ],
+  [
+   "Shaxsiy brend",
+   "Rahbar shaxsiy brendni nimadan boshlaydi",
+   "Blogerga aylanmasdan, mutaxassis sifatida ishonch qozonish yo‘li.",
+   "<p>Odamlar kompaniyadan ko‘ra insonga tezroq ishonadi. Rahbarning shaxsiy brendi mijoz, hamkor va kuchli xodimlarni jalb qilishga yordam beradi.</p><h2>1. Bitta mavzu tanlang</h2><p>“Biznes haqida hamma narsa” eslab qolinmaydi. O‘zingiz eng yaxshi biladigan bitta yo‘nalishni oling va kamida uch oy shu haqda gapiring.</p><h2>2. Tajribangizni yozib chiqing</h2><p>Qanday xato qilgansiz, qaysi qaror ish bergan, mijoz bilan qanday vaziyat bo‘lgan — bular boshqalarda yo‘q kontent. Mijoz nomini faqat uning ruxsati bilan ayting.</p><h2>3. Qulay formatni toping</h2><p>Kameradan tortinsangiz, matn yoki suhbat shaklidan boshlang. Gapirish oson bo‘lsa, qisqa video yozing. Davom ettira oladigan format eng yaxshi formatdir.</p><h2>4. Va’da emas, dalil ko‘rsating</h2><ul><li>Bajarilgan ish va uning raqamlari</li><li>Mijoz bilan suhbat</li><li>Chiqishlar, master-klasslar, maqolalar</li></ul><h2>5. Vaqtni chegaralang</h2><p>Haftasiga ikki soat ajrating: bir soat fikr va ssenariy, bir soat suratga olish. Montaj va joylashni jamoaga topshirish mumkin, lekin fikr sizniki bo‘lishi shart.</p><p>Bu ishni jamoamizga topshirmoqchimisiz? Xizmat haqida: <a href=\"/xizmat/shaxsiy-brend\">Shaxsiy brend</a>.</p>"
+  ],
+  [
+   "Prodakshen",
+   "Sotadigan reklama videosi: suratga olishdan oldin",
+   "Ssenariy, birinchi soniyalar va suratga olish kuni uchun nazorat ro‘yxati.",
+   "<p>Reklama videosining natijasi ko‘pincha kameraga emas, suratga olishdan oldingi tayyorgarlikka bog‘liq.</p><h2>Avval uchta savolga javob bering</h2><ul><li>Video kim uchun?</li><li>Tomoshabin ko‘rgandan keyin nima qilishi kerak?</li><li>U nega aynan sizga ishonishi kerak?</li></ul><h2>Birinchi soniyalar</h2><p>Logotipdan boshlamang. Tomoshabin o‘zini taniydigan vaziyat, savol yoki natijadan boshlang. Ko‘pchilik videoni ovozsiz ko‘radi, shuning uchun subtitr qo‘ying.</p><h2>Oddiy ssenariy</h2><ul><li>Muammo: tomoshabinga tanish vaziyat</li><li>Yechim: mahsulot qanday yordam beradi</li><li>Dalil: natija, sharh yoki jarayon</li><li>Chaqiriq: bitta aniq harakat</li></ul><h2>Suratga olish kuni uchun ro‘yxat</h2><ul><li>Tasdiqlangan ssenariy va kadrlar ro‘yxati</li><li>Joy, yorug‘lik va ovoz oldindan tekshirilgan</li><li>Mahsulot va kiyim tayyor</li><li>Vertikal va gorizontal formatlar rejalashtirilgan</li><li>Suratga tushganlarning roziligi olingan</li></ul><p>Bir xil videoning ikki-uch xil boshlanishini tayyorlang va reklamada solishtiring. Qaysi biri yaxshi ishlashini taxmin emas, raqam ko‘rsatadi.</p><p>Bu ishni jamoamizga topshirmoqchimisiz? Xizmat haqida: <a href=\"/xizmat/prodakshen\">Prodakshen</a>.</p>"
   ]
  ],
  "J": [
@@ -790,38 +609,11 @@
   [
    "sotuv",
    "Sotuv bo‘limida KPI va natijaga bog‘langan motivatsiya tizimi bormi?"
-  ],
-  [
-   "it",
-   "Barcha lid va mijozlar CRM tizimida yuritiladimi?"
-  ],
-  [
-   "it",
-   "Asosiy hisobotlarni qo‘lda yig‘masdan, bir tugma bilan ola olasizmi?"
-  ],
-  [
-   "tizim",
-   "Asosiy jarayonlar uchun yozma reglament (SOP) va lavozim yo‘riqnomalari bormi?"
-  ],
-  [
-   "tizim",
-   "Siz 2 hafta yo‘q bo‘lsangiz, biznes odatdagidek ishlay oladimi?"
-  ],
-  [
-   "hr",
-   "Xodim tanlashda tizimli bosqichlar (test, intervyu, sinov kuni) bormi?"
-  ],
-  [
-   "hr",
-   "Xodimlar muntazam o‘qitiladimi va o‘qish natijasi o‘lchanadimi?"
   ]
  ],
  "AREA": [
   "Marketing",
-  "Sotuv",
-  "IT",
-  "Tizim",
-  "HR"
+  "Sotuv"
  ],
  "PRIV": {
   "t": "Maxfiylik siyosati",
@@ -860,6 +652,7 @@
   "n": "Bu namunaviy matn — ishga tushirishdan oldin yurist bilan tekshiring."
  },
  "UI": {
+  "mid": "Marketing va sotuv bitta dasturda ishlaydi.",
   "more": "Bosing — batafsil",
   "home": "Bosh sahifa",
   "svc": "Xizmatlar",
@@ -953,10 +746,10 @@
   "part": "Qisman",
   "no": "Yo‘q",
   "qBack": "← Oldingi savol",
-  "qRes": "Tizimlashganlik darajangiz",
-  "tLow": "Biznes asosan egasining kuchi bilan ishlayapti — tizimlashtirish eng katta o‘sish manbai.",
-  "tMid": "Asos bor, lekin bir nechta bo‘lim tizimsiz — aynan ular o‘sishni ushlab turibdi.",
-  "tHigh": "Biznesingiz yaxshi tizimlashgan — endi masshtab va avtomatlashtirish bosqichi.",
+  "qRes": "Marketing va sotuv darajangiz",
+  "tLow": "Marketing va sotuv hozircha tizimsiz ishlayapti — bu eng katta o‘sish imkoniyatingiz.",
+  "tMid": "Asos bor, lekin ayrim bo‘g‘inlar zaif — aynan ular o‘sishni ushlab turibdi.",
+  "tHigh": "Marketing va sotuvingiz yaxshi yo‘lga qo‘yilgan — endi masshtab bosqichi.",
   "qRec": "Sizga tavsiya etamiz",
   "qAgain": "Qayta boshlash",
   "qSend": "Natija bilan bepul strategiya olish",
@@ -994,8 +787,9 @@
   ],
   "mDark": "Qora rejimga o‘tish",
   "mLight": "Oq rejimga o‘tish",
-  "title": "Imperator Biznes — marketing, sotuv, IT, HR va biznesni tizimlashtirish",
+  "title": "Imperator Biznes — marketing va sotuv xizmatlari",
   "privL": "Huquqiy ma’lumot",
-  "contact": "Aloqa"
+  "contact": "Aloqa",
+  "rt": "daqiqalik o‘qish"
  }
 }

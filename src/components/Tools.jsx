@@ -10,7 +10,7 @@ import uz from '../content/uz.json';
 export default function Tools() {
   const [tab, setTab] = useState('pq');
   return (
-    <section className="band tl" id="vositalar">
+    <section className="band tl" id="vositalar" data-depth>
       <div className="wrap">
         <T as="p" k="tl.l" className="lbl rv" />
         <T as="h2" k="tl.h" className="rv" style={{ marginTop: 18 }} />
@@ -37,7 +37,7 @@ function Quiz() {
       <div className="qz">
         <div>
           <p className="qn">{u('qN')} {pad(qi + 1)} / {Q.length} · <span style={{ color: 'var(--te2)' }}>{A[AREA_ID.indexOf(Q[qi][0])]}</span></p>
-          <p className="qt">{Q[qi][1]}</p>
+          <p className="qt" key={qi}>{Q[qi][1]}</p>
           <div className="qa">{[[2, 'yes'], [1, 'part'], [0, 'no']].map(([v, k]) => <button key={k} onClick={() => setAns([...ans, v])}>{u(k)}</button>)}</div>
           <div className="qbar"><i style={{ width: (qi / Q.length) * 100 + '%' }} /></div>
           {qi > 0 && <button className="qback" onClick={() => setAns(ans.slice(0, -1))}>{u('qBack')}</button>}

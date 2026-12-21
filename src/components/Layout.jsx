@@ -41,11 +41,11 @@ export function Footer() {
       <div className="strip lbl">
         <span>© {new Date().getFullYear()} Imperator Biznes</span>
         <nav>
-          {[['k74', 'xizmatlar'], ['k75', 'haqimizda'], ['k76', 'natijalar'], ['k77', 'blog'], ['k78', 'vakansiya'], ['k79', 'aloqa']].map(([k, id]) => <T key={k} as="a" k={k} href={'#' + id} />)}
+          {[['k74', 'xizmatlar'], ['k75', 'haqimizda'], ['k76', 'natijalar'], ['k77', 'blog'], ['k79', 'aloqa']].map(([k, id]) => <T key={k} as="a" k={k} href={'#' + id} />)}
           <T as="a" k="ft.priv" href="/maxfiylik" data-link="" />
         </nav>
       </div>
-      <div className="big" aria-hidden="true"><span className="lg" style={{ height: '.72em', marginRight: '.06em', verticalAlign: '-.02em' }} />Imperator<i>.</i></div>
+      <div className="big rv" aria-hidden="true"><span className="lg" style={{ height: '.72em', marginRight: '.06em', verticalAlign: '-.02em' }} />{[...'Imperator'].map((c, i) => <b key={i} style={{ '--n': i }}>{c}</b>)}<i>.</i></div>
     </footer>
   );
 }

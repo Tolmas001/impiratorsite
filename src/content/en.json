@@ -1,11 +1,11 @@
 {
  "t": {
-  "k0": "Marketing · Sales · IT · Systems · HR",
+  "k0": "Marketing · Sales",
   "k1": "Built for the Uzbekistan market",
   "k2": "Building a business empire together.",
   "k3": "<b>About us</b> · Imperator Biznes",
   "k4": "Growing a business takes more than ads or sales — it takes <em>a complete system, strategy and team</em>.",
-  "k5": "Imperator Biznes helps entrepreneurs in Uzbekistan grow, systematise and automate their businesses. We analyse each client’s business from the ground up, find the root of the problem and put in place a system that is accountable for results. We don’t stop at advice — we implement the changes with you.",
+  "k5": "Imperator Biznes helps entrepreneurs in Uzbekistan grow their marketing and sales. We analyse each client’s business from the ground up, find the root of the problem and put in place a system that is accountable for results. We don’t stop at advice — we implement the changes with you.",
   "k6": "Turning 10,000+ entrepreneurs in Uzbekistan into owners of truly systematised businesses — our goal and our mission to take the national business culture to the next level.",
   "k7": "How we work",
   "k8": "Analysis",
@@ -13,7 +13,7 @@
   "k10": "Strategy",
   "k11": "The root cause and a roadmap measured by KPIs.",
   "k12": "Implementation",
-  "k13": "We implement advertising, sales, CRM, team and systems ourselves.",
+  "k13": "We set up the advertising, the sales process and the sales team ourselves.",
   "k14": "Results",
   "k15": "Monthly reporting, analysis and optimisation — until results are stable.",
   "k16": "Our values",
@@ -22,7 +22,7 @@
   "k19": "Every project is numbers, growth and facts.",
   "k20": "II",
   "k21": "Systems thinking",
-  "k22": "Marketing → sales → HR → IT → finance.",
+  "k22": "Marketing → sales → reporting → growth.",
   "k23": "III",
   "k24": "Honesty and transparency",
   "k25": "Real results and measurable KPIs.",
@@ -32,14 +32,14 @@
   "k29": "V",
   "k30": "Innovation",
   "k31": "We use technology to make business simpler and faster.",
-  "k32": "From marketing to HR in one system",
+  "k32": "Marketing and sales in one team",
   "k33": "Experienced hands-on specialists",
   "k34": "Personal approach and ongoing partnership",
   "k35": "A results KPI in every project",
   "k36": "Solutions tailored to Uzbekistan",
-  "k37": "<b>Services</b> · 5 areas, 19 services",
-  "k38": "A practical solution for every part of your business",
-  "k39": "Marketing, sales, IT, systems and HR — every service follows “problem → solution → process → result”. Flick cards aside to browse, tap one to read more.",
+  "k37": "<b>Services</b> · 2 areas, 10 services",
+  "k38": "Practical solutions for marketing and sales",
+  "k39": "Marketing and sales — every service follows “problem → solution → process → result”. Flick cards aside to browse, tap one to read more.",
   "k40": "Read more",
   "k41": "Get a consultation",
   "k42": "Drag or use ← → keys",
@@ -68,10 +68,10 @@
   "k66": "Your business is our next success story",
   "k67": "We’ll analyse your business and offer a 3-stage growth strategy for free.",
   "k68": "Menu",
-  "k69": "<a href=\"#xizmatlar\">Services</a><a href=\"#haqimizda\">About</a><a href=\"#natijalar\">Results</a><a href=\"#blog\">Blog</a><a href=\"#vakansiya\">Careers</a><a href=\"#aloqa\">Contact</a>",
+  "k69": "<a href=\"#xizmatlar\">Services</a><a href=\"#haqimizda\">About</a><a href=\"#natijalar\">Results</a><a href=\"#blog\">Blog</a><a href=\"#aloqa\">Contact</a>",
   "k70": "Consultation",
   "k71": "Building a business empire together.",
-  "k72": "A business that grows without its owner and is run by numbers — marketing, sales, IT, HR and systems in one team.",
+  "k72": "A business that grows steadily and is run by numbers — marketing and sales in one team.",
   "k73": "<a class=\"btn\" href=\"#aloqa\">Get a consultation</a><a class=\"btn o\" href=\"#xizmatlar\">Services</a>",
   "k74": "Services",
   "k75": "About",
@@ -82,7 +82,7 @@
   "tr.l1": "<b>Our clients</b> · they trusted us",
   "tr.l2": "<b>Reviews</b> · in our clients’ words",
   "tl.l": "<b>Free tools</b> · in 2 minutes",
-  "tl.h": "How systematised is your business?",
+  "tl.h": "How strong are your marketing and sales?",
   "tl.t1": "Business audit test",
   "tl.t2": "Results calculator",
   "cl.b": "Monthly ad budget",
@@ -351,217 +351,6 @@
      ]
     }
    ]
-  },
-  {
-   "id": "it",
-   "name": "IT services",
-   "items": [
-    {
-     "t": "CRM & business automation",
-     "s": "Bitrix24, amoCRM or custom CRM — control from lead to sale.",
-     "p": null,
-     "y": "We unite sales, marketing and service in one CRM.",
-     "yl": "Goal",
-     "j": [
-      "Implement Bitrix24, amoCRM or a custom CRM",
-      "Integrate departments",
-      "Automated pipeline: lead → client → offer → deal",
-      "Real-time KPIs and financials",
-      "SMS/email and reminder automation"
-     ],
-     "r": [
-      "An organised client base",
-      "Every lead under control",
-      "Reports in one click",
-      "Up to 60% fewer lost clients",
-      "Leadership monitors the business online"
-     ],
-     "a": [
-      "Full staff training",
-      "CRM + website + bot + ads integration"
-     ]
-    },
-    {
-     "t": "Website & online store",
-     "s": "Not a digital business card — a site that sells.",
-     "p": null,
-     "y": "A convenient web presence that strengthens the brand and brings sales.",
-     "yl": "Goal",
-     "j": [
-      "UI/UX design",
-      "SEO for Google and Yandex",
-      "Click, Payme, Stripe integration",
-      "Responsive design",
-      "Google Analytics, Meta Pixel"
-     ],
-     "r": [
-      "The site works for sales",
-      "Visitors become clients",
-      "The company looks credible"
-     ],
-     "a": [
-      "Launch and technical support"
-     ]
-    },
-    {
-     "t": "Telegram bots, mobile apps, platforms",
-     "s": "Ordering, service and management systems that run 24/7.",
-     "p": null,
-     "y": "A digital product built around your process: a bot, an app or an internal platform.",
-     "yl": "Goal",
-     "j": [
-      "Telegram bot: orders, sales, staff control",
-      "Mobile app: Android and iOS",
-      "Custom platform: CRM, ERP, LMS, HRM"
-     ],
-     "r": [
-      "A service that runs 24/7",
-      "A convenient client interface",
-      "Automatic orders and notifications"
-     ],
-     "a": [
-      "Design, backend, testing and launch by one team"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tizim",
-   "name": "Systems",
-   "items": [
-    {
-     "t": "Consulting & audit",
-     "s": "Sales, marketing, IT, HR, finance and service — a full diagnosis.",
-     "p": null,
-     "y": "A “system map” of the business: who is responsible for what, when and how.",
-     "yl": "Goal",
-     "j": [
-      "Interview and data collection",
-      "Internal process analysis",
-      "SWOT analysis",
-      "Final report and strategic roadmap"
-     ],
-     "r": [
-      "Clear diagnosis: problems and opportunities",
-      "An operating model for each department",
-      "A step-by-step plan"
-     ],
-     "a": [
-      "Personal consulting sessions for the owner"
-     ]
-    },
-    {
-     "t": "Full business systematisation",
-     "s": "SOPs, regulations, KPIs and monitoring — a company that runs like a machine.",
-     "p": "Disorder and the human factor slow the business down.",
-     "y": "We implement job descriptions, regulations, SOPs, KPIs and CRM/HRM/finance monitoring.",
-     "j": [
-      "System design based on the audit",
-      "Automate structure and processes",
-      "Integrate KPIs",
-      "Training and onboarding",
-      "Monitoring and support"
-     ],
-     "r": [
-      "Every department works to clear standards",
-      "Staff make decisions independently",
-      "The business runs without the owner",
-      "2–3× efficiency"
-     ],
-     "a": [
-      "3 months of guaranteed support"
-     ]
-    },
-    {
-     "t": "Freeing the owner from operations",
-     "s": "The owner works on the business, not in it.",
-     "p": "The owner spends their time on daily operations, with no time left for strategy.",
-     "y": "Through delegation, middle managers, a dashboard and reporting, we turn the owner into a strategic leader.",
-     "j": [
-      "Step the owner out of daily processes gradually",
-      "Prepare department heads and motivation",
-      "Automate monitoring",
-      "Track and stabilise results"
-     ],
-     "r": [
-      "The company grows on strategic decisions",
-      "The system makes a profit without the owner",
-      "The owner regains time and freedom"
-     ],
-     "a": [
-      "Weekly and monthly owner reports"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "hr",
-   "name": "HR",
-   "items": [
-    {
-     "t": "Hiring qualified staff",
-     "s": "Headhunting, psychometric tests, 3-stage interviews and a trial day.",
-     "p": null,
-     "y": "The right people for every role — aligned with your values and focused on results.",
-     "yl": "Goal",
-     "j": [
-      "Role profile and competency model",
-      "Job posts and candidate pool (headhunting)",
-      "Psychometric tests; HR, technical and culture interviews",
-      "Trial day and onboarding"
-     ],
-     "r": [
-      "The right person for every department",
-      "Staff turnover down up to 40%",
-      "New hires deliver within 2–3 weeks"
-     ],
-     "a": [
-      "HR diagnostic report"
-     ]
-    },
-    {
-     "t": "Staff training & development",
-     "s": "Dedicated modules for sales, marketing and leadership.",
-     "p": null,
-     "y": "Equip the team with modern knowledge, soft/hard skills and effective ways of working.",
-     "yl": "Goal",
-     "j": [
-      "Assess current level",
-      "Design the training programme",
-      "Training and practical sessions",
-      "Measure results (pre/post test)"
-     ],
-     "r": [
-      "Skills up 50–70%",
-      "Higher motivation and trust",
-      "Everyone delivers in their role"
-     ],
-     "a": [
-      "KPI-based development system"
-     ]
-    },
-    {
-     "t": "HR department from scratch",
-     "s": "Structure, regulations, KPIs and company culture.",
-     "p": null,
-     "y": "Set up and automate the HR function systematically.",
-     "yl": "Goal",
-     "j": [
-      "HR strategy",
-      "Hiring, evaluation and motivation regulations",
-      "Automation via CRM/ERP",
-      "HR team training and monitoring"
-     ],
-     "r": [
-      "A self-running HR department",
-      "Stable motivation",
-      "A company that grows through its people"
-     ],
-     "a": [
-      "HR management consulting for leaders"
-     ]
-    }
-   ]
   }
  ],
  "R": [
@@ -745,6 +534,42 @@
    "A business that grows without its owner",
    "Stepping out of operations through delegation and reporting.",
    "<p>Many entrepreneurs become the busiest employee in their own business: every decision and every problem goes through the owner. The result: no time for strategy and growth.</p><h2>Delegation and authority</h2><p>First, write down who makes which decisions. Job descriptions and SOPs replace the habit of “asking the owner”.</p><h2>Middle managers</h2><p>Prepare department heads and tie their motivation to results — then the team runs operations.</p><h2>Dashboard and reports</h2><p>The owner doesn’t need to be in the office every day: key metrics live in a dashboard, and weekly and monthly reports arrive automatically.</p><ul><li>The owner works on the business, not in it</li><li>Decisions are made by the system</li><li>Revenue keeps growing without the owner</li></ul>"
+  ],
+  [
+   "Marketing",
+   "How to calculate cost per lead and ROI",
+   "Four simple formulas, tested on a real project.",
+   "<p>You can tell whether advertising works from four numbers, not from a feeling. An ordinary spreadsheet is enough.</p><h2>The four key formulas</h2><ul><li><b>CPL</b> (cost per lead) = ad budget ÷ number of leads</li><li><b>Conversion</b> = number of clients ÷ number of leads × 100%</li><li><b>CAC</b> (cost per client) = ad budget ÷ number of clients</li><li><b>Revenue return</b> = revenue from ads ÷ ad budget</li></ul><h2>Example: the Salesway project</h2><p>Budget $500, 130 leads, 40% conversion, revenue $52,000. So one lead cost about $3.85, 52 of the 130 leads became clients, and one client cost $9.6. Each dollar spent on ads brought 104 dollars in revenue. That ratio is what “ROI” means on our site.</p><h2>Revenue is not profit yet</h2><p>This ratio leaves out product cost, salaries and other expenses. Subtract those too to find net profit. In a low-margin business, even a high return can leave little profit.</p><h2>Common mistakes</h2><ul><li>Looking only at cost per lead: a cheap lead that never buys is expensive</li><li>Adding all channels into one number</li><li>Counting repeat and accidental enquiries as leads</li><li>Not asking clients how they found you</li></ul><p>First step: write down these four numbers for each channel for last month. The table alone usually shows where more money should go.</p><p>Want our team to do this for you? About the service: <a href=\"/xizmat/performance-marketing\">Performance marketing</a>.</p>"
+  ],
+  [
+   "Social media",
+   "How to build a one-month content plan",
+   "A simple routine that ends the daily “what do we post today?”.",
+   "<p>Without a plan, a page ends up with two kinds of posts: discounts and holiday greetings. A plan gives each post a clear job.</p><h2>1. Collect questions first</h2><p>Write down the 20 questions clients ask your managers most: price, timing, warranty, what makes you different. That is a ready list of topics, because it is what people want to know.</p><h2>2. Split posts into four types</h2><ul><li><b>Useful:</b> advice, buying guides, common mistakes</li><li><b>Trust:</b> client reviews, finished work, process videos</li><li><b>Introduction:</b> the team, production, daily work</li><li><b>Sales:</b> the offer, the price, a clear call to action</li></ul><h2>3. Set a weekly rhythm</h2><p>Three good posts a week do more than a rushed one every day. Pick a pace your team can keep and fix the days in advance.</p><h2>4. Shoot in one day</h2><p>Filming a month of videos in one day saves time and money. The scripts need to be written beforehand.</p><h2>5. Review at the end of the month</h2><p>Look at saves, shares, messages and enquiries instead of likes. Repeat the three best topics next month in another format.</p><p>Want our team to do this for you? About the service: <a href=\"/xizmat/smm\">SMM</a>.</p>"
+  ],
+  [
+   "Sales",
+   "What to say when a client says “too expensive”",
+   "How a sales script is built, and the four most common objections.",
+   "<p>A script is a map of the conversation, not a text to memorise. It reminds the manager of the next question and helps every client get the same quality of service.</p><h2>Order of the conversation</h2><ul><li>Greet the client and say why you are calling</li><li>Find the need: ask and listen</li><li>Offer a solution for that exact need</li><li>Answer the objection</li><li>Agree the next step with a date and time</li></ul><h2>“Too expensive”</h2><p>Don’t rush to a discount. First ask: “Expensive compared with what?” Depending on the answer, explain the difference or offer an option that fits the budget.</p><h2>“I’ll think about it”</h2><p>There is often an unasked question behind this. Say: “Of course. What else do you need to know to decide?” Then set a time to talk again.</p><h2>“Others are cheaper”</h2><p>Don’t criticise the competitor. Compare together what each offer includes: timing, warranty, service, extra charges.</p><h2>“I have no time now”</h2><p>Keep it short. Offer two exact times: “Does today at 17:00 suit you, or tomorrow at 11:00?”</p><p>Listen to a few calls with the team every week and add new objections to the library. That keeps the script alive.</p><p>Want our team to do this for you? About the service: <a href=\"/xizmat/sotuv-trening\">Turning managers into strong closers</a>.</p>"
+  ],
+  [
+   "Branding",
+   "Naming a business: 7 checks",
+   "What to check before the name goes to print.",
+   "<p>Changing a name later is expensive: signs, packaging, pages, documents and your clients’ memory. It is better to test it at the start.</p><h2>The checklist</h2><ul><li><b>Sound:</b> is it clear the first time over the phone?</li><li><b>Spelling:</b> can someone who hears it write it correctly?</li><li><b>Meaning:</b> does it mean anything awkward in Uzbek, Russian or English?</li><li><b>Difference:</b> could it be confused with other names in your industry?</li><li><b>Growth:</b> will it still fit a new product or city?</li><li><b>Availability:</b> are the domain and social media names free?</li><li><b>Rights:</b> can it be registered as a trademark?</li></ul><h2>How to choose</h2><p>Write 30–50 options and use the list to cut them to 3–5. Then show them to future clients, not friends, and ask a day later which one they remember.</p><h2>What comes after the name</h2><p>The name is only the start of a brand. Positioning (who it is for and how it differs), logo, colours and tone of voice complete it. With all of this in one brand book, every designer works the same way.</p><p>Make the final trademark decision together with a specialist.</p><p>Want our team to do this for you? About the service: <a href=\"/xizmat/branding-naming\">Branding & naming</a>.</p>"
+  ],
+  [
+   "Personal brand",
+   "Where a leader should start with a personal brand",
+   "Earning trust as an expert without becoming a blogger.",
+   "<p>People trust a person faster than a company. A leader’s personal brand helps attract clients, partners and strong employees.</p><h2>1. Choose one topic</h2><p>“Everything about business” is not memorable. Take the one area you know best and talk about it for at least three months.</p><h2>2. Write down your experience</h2><p>The mistakes you made, the decision that worked, a situation with a client: nobody else has this content. Name a client only with their permission.</p><h2>3. Find a comfortable format</h2><p>If the camera makes you nervous, start with text or an interview. If talking is easy, record short videos. The best format is the one you can keep up.</p><h2>4. Show proof, not promises</h2><ul><li>Finished work and its numbers</li><li>A conversation with a client</li><li>Talks, workshops, articles</li></ul><h2>5. Limit the time</h2><p>Set aside two hours a week: one for ideas and the script, one for filming. The team can edit and publish, but the thinking has to be yours.</p><p>Want our team to do this for you? About the service: <a href=\"/xizmat/shaxsiy-brend\">Personal brand</a>.</p>"
+  ],
+  [
+   "Production",
+   "A video ad that sells: before the shoot",
+   "The script, the first seconds and a checklist for the day.",
+   "<p>The result of a video ad usually depends less on the camera than on the preparation before the shoot.</p><h2>Answer three questions first</h2><ul><li>Who is the video for?</li><li>What should the viewer do after watching?</li><li>Why should they believe you?</li></ul><h2>The first seconds</h2><p>Don’t open with a logo. Open with a situation the viewer recognises, a question or a result. Many people watch without sound, so add subtitles.</p><h2>A simple script</h2><ul><li>Problem: a situation the viewer knows</li><li>Solution: how the product helps</li><li>Proof: a result, a review or the process</li><li>Call to action: one clear step</li></ul><h2>Checklist for the shooting day</h2><ul><li>Approved script and shot list</li><li>Location, light and sound tested in advance</li><li>Product and clothing ready</li><li>Vertical and horizontal formats planned</li><li>Consent from everyone on camera</li></ul><p>Prepare two or three different openings for the same video and compare them in ads. The numbers will show which works better.</p><p>Want our team to do this for you? About the service: <a href=\"/xizmat/prodakshen\">Production</a>.</p>"
   ]
  ],
  "J": [
@@ -780,38 +605,11 @@
   [
    "sotuv",
    "Does your sales team have KPIs and results-linked motivation?"
-  ],
-  [
-   "it",
-   "Are all leads and clients tracked in a CRM?"
-  ],
-  [
-   "it",
-   "Can you get key reports in one click, without collecting them by hand?"
-  ],
-  [
-   "tizim",
-   "Do you have written SOPs and job descriptions for core processes?"
-  ],
-  [
-   "tizim",
-   "If you were away for 2 weeks, would the business run as usual?"
-  ],
-  [
-   "hr",
-   "Do you hire through structured stages (tests, interviews, trial day)?"
-  ],
-  [
-   "hr",
-   "Are staff trained regularly, and are training results measured?"
   ]
  ],
  "AREA": [
   "Marketing",
-  "Sales",
-  "IT",
-  "Systems",
-  "HR"
+  "Sales"
  ],
  "PRIV": {
   "t": "Privacy policy",
@@ -850,6 +648,7 @@
   "n": "This is template text — have it reviewed by a lawyer before launch."
  },
  "UI": {
+  "mid": "Marketing and sales run in one piece of software.",
   "more": "Tap for details",
   "home": "Home",
   "svc": "Services",
@@ -940,10 +739,10 @@
   "part": "Partly",
   "no": "No",
   "qBack": "← Previous question",
-  "qRes": "Your systematisation level",
-  "tLow": "The business runs mostly on the owner’s effort — systematisation is your biggest growth lever.",
-  "tMid": "The foundation is there, but a few departments lack systems — and they’re holding growth back.",
-  "tHigh": "Your business is well systematised — time to scale and automate.",
+  "qRes": "Your marketing and sales level",
+  "tLow": "Your marketing and sales run without a system for now — that is your biggest opportunity to grow.",
+  "tMid": "The foundation is there, but a few links are weak — and they’re holding growth back.",
+  "tHigh": "Your marketing and sales are well set up — time to scale.",
   "qRec": "We recommend",
   "qAgain": "Start over",
   "qSend": "Get a free strategy based on this result",
@@ -981,8 +780,9 @@
   ],
   "mDark": "Switch to dark mode",
   "mLight": "Switch to light mode",
-  "title": "Imperator Biznes — marketing, sales, IT, HR and business systems",
+  "title": "Imperator Biznes — marketing and sales services",
   "privL": "Legal",
-  "contact": "Contact"
+  "contact": "Contact",
+  "rt": "min read"
  }
 }

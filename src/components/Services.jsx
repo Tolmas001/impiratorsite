@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef } from 'react';
 import { useI18n, T, Html } from '../lib/i18n.jsx';
+import { DeptArt } from './Fx.jsx';
 import { navigate } from '../lib/router.jsx';
 import { SERVICE_SLUGS } from '../config.js';
 import { pad, reducedMotion } from '../lib/hooks.js';
@@ -86,6 +87,7 @@ export default function Services() {
               <article className="dc" key={s.slug}>
                 <span className="gh">{pad(i + 1)}</span>
                 <div className="hd"><span className="lbl"><b>{s.g}</b></span><span className="lbl">{pad(i + 1)} / {ALL.length}</span></div>
+                <DeptArt id={s.gid} />
                 <Html as="h3" html={s.t} />
                 <Html as="p" className="s" html={s.s} />
                 <ul>{s.r.slice(0, 2).map((x, j) => <Html as="li" key={j} html={x} />)}</ul>

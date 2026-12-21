@@ -29,7 +29,7 @@ export default function Results() {
 
   const H = HEAD.map(k => t(k).replace(/<[^>]+>/g, ''));
   return (
-    <section className="band res" id="natijalar">
+    <section className="band res" id="natijalar" data-depth>
       <div className="wrap">
         <T as="p" k="k43" className="lbl rv" />
         <T as="h2" k="k44" className="rv" style={{ marginTop: 18 }} />

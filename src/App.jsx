@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { useI18n } from './lib/i18n.jsx';
 import { usePath, match, navigate, scrollToId } from './lib/router.jsx';
-import { useReveal } from './lib/hooks.js';
+import { bindPage, initFx } from './lib/fx.js';
 import { trackPage } from './lib/analytics.js';
 import { Nav, Footer, Fab } from './components/Layout.jsx';
 import { Home, ServicePage, CasePage, BlogPage, PrivacyPage, NotFound } from './pages/Pages.jsx';
@@ -33,7 +33,8 @@ export default function App() {
   }, [route.key]);
 
   useEffect(() => { if (route.key === 'home') document.title = u('title'); }, [lang]);
-  useReveal([route.key, lang]);
+  useEffect(() => { let off; const id = requestAnimationFrame(() => { off = bindPage(); }); return () => { cancelAnimationFrame(id); off?.(); }; }, [route.key, lang]);
+  useEffect(initFx, []);
 
   // Matn ichidagi havolalar (#xizmatlar, /maxfiylik, /#aloqa) — sahifani qayta yuklamasdan
   useEffect(() => {
@@ -60,6 +61,8 @@ export default function App() {
   return (
     <>
       <Nav />
+      <div className="prog" aria-hidden="true" /><div className="cur" aria-hidden="true" />
+      <div key={'w' + route.key} className="wipe" aria-hidden="true">{[0, 1, 2, 3, 4].map(i => <i key={i} style={{ '--i': i }} />)}</div>
       <div key={route.key} className="view">{route.el}</div>
       <Fab />
       <Footer />

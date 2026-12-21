@@ -7,7 +7,6 @@ import { track } from '../lib/analytics.js';
 
 export function Lists() {
   const { d, u } = useI18n();
-  const { prefill } = usePrefill();
   return (
     <>
       <section className="band" id="blog">
@@ -17,16 +16,6 @@ export function Lists() {
           <div className="lst">
             {d.B.map((p, i) => <Link key={BLOG_SLUGS[i]} to={'/blog/' + BLOG_SLUGS[i]} className="rv"><span className="lbl">{p[0]}</span><div><b>{p[1]}</b><p>{p[2]}</p></div><em>{u('read')}</em></Link>)}
           </div>
-        </div>
-      </section>
-      <section className="band" id="vakansiya" style={{ paddingTop: 0 }}>
-        <div className="wrap">
-          <T as="p" k="k62" className="lbl rv" />
-          <T as="h2" k="k63" className="rv" style={{ marginTop: 18 }} />
-          <div className="lst">
-            {d.J.map(j => <a key={j[1]} href="#aloqa" className="rv" onClick={() => prefill({ service: u('vac'), message: u('pos') + j[1] + '\n', source: 'vacancy' })}><span className="lbl">{j[0]}</span><div><b>{j[1]}</b><p>{j[2]}</p></div><em>{u('apply')}</em></a>)}
-          </div>
-          <T as="p" k="k64" className="smp" />
         </div>
       </section>
     </>
@@ -77,21 +66,23 @@ export default function Contact() {
   };
 
   const tel = CFG.phone.replace(/[^\d+]/g, '');
-  const v = x => x || '________';
+  // To'ldirilmagan aloqa ma'lumotlari ko'rsatilmaydi (config.js)
+  const rows = [
+    CFG.phone && ['iPhone', <a href={'tel:' + tel}>{CFG.phone}</a>],
+    CFG.telegram && ['iTg', <a href={'https://t.me/' + CFG.telegram}>@{CFG.telegram}</a>],
+    CFG.instagram && ['iIg', <a href={'https://instagram.com/' + CFG.instagram}>@{CFG.instagram}</a>],
+    CFG.address && ['iAddr', <>{CFG.address}{CFG.mapUrl && <> <a href={CFG.mapUrl}>{u('iMap')}</a></>}</>],
+    CFG.hours && ['iHours', CFG.hours],
+  ].filter(Boolean);
   return (
     <section className="band ct" id="aloqa">
+      <div className="aur" aria-hidden="true"><i /><i /><i /></div>
       <div className="wrap">
         <div>
           <T as="p" k="k65" className="lbl rv" />
           <T as="h2" k="k66" className="rv" style={{ marginTop: 18 }} />
           <T as="p" k="k67" className="lead rv" />
-          <div className="inf rv">
-            <div><span>{u('iPhone')}</span><b>{CFG.phone ? <a href={'tel:' + tel}>{CFG.phone}</a> : v()}</b></div>
-            <div><span>{u('iTg')}</span><b>{CFG.telegram ? <a href={'https://t.me/' + CFG.telegram}>@{CFG.telegram}</a> : v()}</b></div>
-            <div><span>{u('iIg')}</span><b>{CFG.instagram ? <a href={'https://instagram.com/' + CFG.instagram}>@{CFG.instagram}</a> : v()}</b></div>
-            <div><span>{u('iAddr')}</span><b>{v(CFG.address)}{CFG.mapUrl && <> <a href={CFG.mapUrl} style={{ color: 'var(--am)', fontWeight: 500 }}>{u('iMap')}</a></>}</b></div>
-            <div><span>{u('iHours')}</span><b>{v(CFG.hours)}</b></div>
-          </div>
+          {rows.length > 0 && <div className="inf rv">{rows.map(([k, el]) => <div key={k}><span>{u(k)}</span><b>{el}</b></div>)}</div>}
         </div>
         <form className={state.status === 'sending' ? 'sending' : undefined} onSubmit={submit} noValidate>
           <label><T k="f.name" className="lbl" /><input autoComplete="name" value={f.name} onChange={set('name')} /></label>
@@ -101,7 +92,6 @@ export default function Contact() {
             <select value={f.service} onChange={set('service')}>
               <option value="">{u('notsure')}</option>
               {d.G.map(g => <optgroup key={g.id} label={g.name}>{g.items.map(s => <option key={s.t}>{s.t}</option>)}</optgroup>)}
-              <option>{u('vac')}</option>
             </select>
           </label>
           <div className="bk">
