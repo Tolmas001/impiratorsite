@@ -80,12 +80,12 @@ export function createScene(canvas, { mobile = false } = {}) {
   // Taxt supasi, imperator va yorug'lik
   box(8.4, 0.4, 7.6, 0, 0.04, -15.2, lineT); box(7.4, 0.4, 6.8, 0, 0.44, -15.2, lineT); box(6.4, 0.36, 6, 0, 0.82, -15.2, lineA);
   const pm = new THREE.PMREMGenerator(gl), env = pm.fromScene(new RoomEnvironment(), 0.04); scene.environment = env.texture; scene.environmentIntensity = 0.42; pm.dispose();
-  const emperor = createEmperor({ codeMap: map, logoMap: null }); emperor.group.position.set(0, 1, -16.2); T.add(emperor.group);
+  const emperor = createEmperor({ wordMap: map, logoMap: null }); emperor.group.position.set(0, 1, -16.2); T.add(emperor.group);
   const lamp = (c, i, d, x, y, z) => { const l = new THREE.PointLight(c, i, d, 1.6); l.position.set(x, y, z); T.add(l); };
   lamp(0xffe2b4, 24, 16, 1.8, 7.6, -10.6); lamp(0x3fc6d6, 26, 14, -4.2, 5.4, -14.4); lamp(0xff9a20, 20, 12, 3.6, 6.6, -18);
 
   // Jonli oynalar
-  const P = [['code', -11.8, 5.6, 4.5, 0.42, 5.2], ['crm', 11.9, 6, 4, -0.42, 5.2], ['chart', -13.5, 11, -2, 0.35, 4.4], ['bot', 13.4, 11.3, -2, -0.35, 4.4], ['term', -12.3, 1.4, 7, 0.5, 3.4], ['chart', 12.2, 1.6, 7, -0.5, 3.4], ['crm', -2.9, 5.7, -8.5, 0.62, 2.5], ['code', 2.9, 5.7, -8.5, -0.62, 2.5], ['bot', -2.9, 2.6, -11.5, 0.6, 2.3], ['term', 2.9, 2.6, -11.5, -0.6, 2.3]];
+  const P = [['post', -11.8, 5.6, 4.5, 0.42, 5.2], ['funnel', 11.9, 6, 4, -0.42, 5.2], ['chart', -13.5, 11, -2, 0.35, 4.4], ['bot', 13.4, 11.3, -2, -0.35, 4.4], ['plan', -12.3, 1.4, 7, 0.5, 3.4], ['post', 12.2, 1.6, 7, -0.5, 3.4], ['crm', -2.9, 5.7, -8.5, 0.62, 2.5], ['chart', 2.9, 5.7, -8.5, -0.62, 2.5], ['bot', -2.9, 2.6, -11.5, 0.6, 2.3], ['plan', 2.9, 2.6, -11.5, -0.6, 2.3]];
   const kinds = {}; const panels = P.map(([k, x, y, z, ry, w], i) => {
     const tx = (kinds[k] ||= panelTexture(k)); const m = new THREE.Mesh(new THREE.PlaneGeometry(w, w * 0.75), new THREE.MeshBasicMaterial({ map: tx.t, transparent: true, side: THREE.DoubleSide, color: 0xcfcfcf }));
     m.position.set(x, y, z); m.rotation.y = ry; scene.add(m); return { m, y, ry, i };

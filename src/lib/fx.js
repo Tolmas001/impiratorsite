@@ -1,7 +1,7 @@
 // Saytning barcha harakat effektlari. Har bo'limga boshqacha; "harakatni kamaytirish" yoqilgan bo'lsa hech biri ishlamaydi.
 import { reducedMotion } from './hooks.js';
 
-const GLYPH = '01<>/{}[]=+*#$%&';
+const GLYPH = 'MARKETINGSOTUV%+$';
 const textNodes = el => { const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), a = []; while (w.nextNode()) if (w.currentNode.nodeValue.trim()) a.push(w.currentNode); return a; };
 
 // Matnni so'zlarga bo'lish: har so'z niqob ostidan chiqadi
@@ -17,7 +17,7 @@ function split(el) {
     t.replaceWith(f);
   });
 }
-// Yozuv kod belgilaridan yig'iladi
+// Yozuv aralash harflardan yig'iladi
 function scramble(el) {
   if (el.dataset.sc) return; el.dataset.sc = 1;
   const ns = textNodes(el).map(n => [n, n.nodeValue, n.nodeValue]), t0 = performance.now(), D = 900;

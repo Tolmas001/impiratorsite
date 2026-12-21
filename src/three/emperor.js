@@ -4,11 +4,11 @@ import * as THREE from 'three';
 const V = (x, y, z) => new THREE.Vector3(x, y, z);
 const sm = x => { x = Math.min(1, Math.max(0, x)); return x * x * (3 - 2 * x); };
 
-export function createEmperor({ codeMap, logoMap }) {
+export function createEmperor({ wordMap, logoMap }) {
   const G = new THREE.Group();
   const std = (color, roughness, metalness, o = {}) => new THREE.MeshStandardMaterial({ color, roughness, metalness, ...o });
   const gold = std(0xf2b01e, 0.26, 1), dark = std(0x0b1c21, 0.45, 0.5), skin = std(0xc58a62, 0.62, 0), hair = std(0xe9e4da, 0.85, 0), fur = std(0xf4efe4, 0.95, 0), eye = std(0x0a0c0e, 0.15, 0);
-  const velvet = std(0x7a1020, 0.72, 0.05, { emissive: 0x2a0308 }), robe = std(0x0f4650, 0.6, 0.1, { emissive: 0xffffff, emissiveMap: codeMap, emissiveIntensity: 0.16 }), gem = std(0x5fd0db, 0.1, 0.2, { emissive: 0x2aa7b5, emissiveIntensity: 1.1 });
+  const velvet = std(0x7a1020, 0.72, 0.05, { emissive: 0x2a0308 }), robe = std(0x0f4650, 0.6, 0.1, { emissive: 0xffffff, emissiveMap: wordMap, emissiveIntensity: 0.16 }), gem = std(0x5fd0db, 0.1, 0.2, { emissive: 0x2aa7b5, emissiveIntensity: 1.1 });
   const add = (p, geo, mat, x = 0, y = 0, z = 0, s = 1) => { const m = new THREE.Mesh(geo, mat); m.position.set(x, y, z); Array.isArray(s) ? m.scale.set(...s) : m.scale.setScalar(s); p.add(m); return m; };
   const Sph = new THREE.SphereGeometry(1, 28, 20), Cyl = new THREE.CylinderGeometry(1, 1, 1, 24), box = (a, b, c) => new THREE.BoxGeometry(a, b, c);
   const lathe = (pts, n = 28) => new THREE.LatheGeometry(pts.map(([x, y]) => new THREE.Vector2(x, y)), n);
