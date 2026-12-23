@@ -40,7 +40,7 @@ export function bindPage() {
   const io = new IntersectionObserver(es => es.forEach(e => {
     if (!e.isIntersecting) return; io.unobserve(e.target); e.target.classList.add('in');
     if (e.target.matches('.lbl')) scramble(e.target);
-  }), { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  }), { threshold: 0.12 });
   document.querySelectorAll('.rv:not(.in)').forEach(el => {
     const sib = [...el.parentElement.children].filter(x => x.classList.contains('rv'));
     el.style.setProperty('--rd', Math.min(sib.indexOf(el), 8) * 0.08 + 's'); io.observe(el);
